@@ -1,0 +1,411 @@
+{
+  "id": "2119000000000000174",
+  "name": "你的甜甜呀",
+  "platform": "蚂蚁财富",
+  "fans": 0,
+  "level": "B",
+  "anchorDate": "2026-11-13",
+  "holdings": [],
+  "operations": [
+    {
+      "id": "008987-o158",
+      "day": "2026-11-13",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": true
+    },
+    {
+      "id": "008987-o155",
+      "day": "2026-11-12",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o153",
+      "day": "2026-11-11",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o151",
+      "day": "2026-11-10",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o147",
+      "day": "2026-11-09",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o140",
+      "day": "2026-11-06",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": true
+    },
+    {
+      "id": "008987-o143",
+      "day": "2026-11-06",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o136",
+      "day": "2026-11-05",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o138",
+      "day": "2026-11-05",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o130",
+      "day": "2026-11-04",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o134",
+      "day": "2026-11-04",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o122",
+      "day": "2026-11-03",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o128",
+      "day": "2026-11-03",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o115",
+      "day": "2026-11-02",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o120",
+      "day": "2026-11-02",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o111",
+      "day": "2026-10-30",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o112",
+      "day": "2026-10-30",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o107",
+      "day": "2026-10-29",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o110",
+      "day": "2026-10-29",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o102",
+      "day": "2026-10-28",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o106",
+      "day": "2026-10-28",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o101",
+      "day": "2026-10-27",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o92",
+      "day": "2026-10-26",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o97",
+      "day": "2026-10-26",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o87",
+      "day": "2026-10-23",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o91",
+      "day": "2026-10-23",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o82",
+      "day": "2026-10-22",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o85",
+      "day": "2026-10-22",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o77",
+      "day": "2026-10-21",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o81",
+      "day": "2026-10-21",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o70",
+      "day": "2026-10-20",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o75",
+      "day": "2026-10-20",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o65",
+      "day": "2026-10-19",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o68",
+      "day": "2026-10-19",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o62",
+      "day": "2026-10-16",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o63",
+      "day": "2026-10-16",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o56",
+      "day": "2026-10-15",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o58",
+      "day": "2026-10-15",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o51",
+      "day": "2026-10-14",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o55",
+      "day": "2026-10-14",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o48",
+      "day": "2026-10-13",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o47",
+      "day": "2026-10-12",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o46",
+      "day": "2026-10-09",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o44",
+      "day": "2026-10-08",
+      "fundCode": "008987",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    }
+  ],
+  "sentiment": {
+    "connected": false,
+    "items": []
+  }
+}

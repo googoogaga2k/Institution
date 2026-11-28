@@ -1,0 +1,5935 @@
+{
+  "identity": {
+    "code": "008987",
+    "shortName": "广发上海金ETF联接C",
+    "companyName": "广发基金",
+    "fundType": "指数型-其他",
+    "riskLevel": "R4",
+    "estabDate": "2020-08-05",
+    "managers": "姚曦",
+    "benchmark": "",
+    "managementFeePct": 0.5,
+    "custodyFeePct": 0.1,
+    "assetSizeYuan": 4376000000,
+    "sizeDate": "2026-09-30"
+  },
+  "perf": {
+    "oneMonth": [
+      {
+        "date": "2026-10-15",
+        "fund": 0,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-16",
+        "fund": 0.8366,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-19",
+        "fund": 0.9411,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-20",
+        "fund": -0.1643,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-21",
+        "fund": -0.6871,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-22",
+        "fund": -1.195,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-23",
+        "fund": -2.9876,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-26",
+        "fund": -3.2166,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-27",
+        "fund": -3.3461,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-28",
+        "fund": -2.6988,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-29",
+        "fund": -2.7436,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-30",
+        "fund": -3.9087,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-02",
+        "fund": -5.8158,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-03",
+        "fund": -5.303,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-04",
+        "fund": -2.8681,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-05",
+        "fund": -0.6224,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-06",
+        "fund": -2.405,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-09",
+        "fund": -1.0207,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-10",
+        "fund": -0.8016,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-11",
+        "fund": -2.0863,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-12",
+        "fund": -4.2125,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-13",
+        "fund": -5.6366,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      }
+    ],
+    "threeMonth": [
+      {
+        "date": "2026-08-11",
+        "fund": 0,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-12",
+        "fund": 0.8714,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-13",
+        "fund": 0.3237,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-14",
+        "fund": -0.8166,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-17",
+        "fund": 0.5577,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-18",
+        "fund": 0.6573,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-19",
+        "fund": -0.4581,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-20",
+        "fund": 2.3104,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-21",
+        "fund": 3.849,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-24",
+        "fund": 5.9005,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-25",
+        "fund": 5.7312,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-26",
+        "fund": 5.4922,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-27",
+        "fund": 4.7951,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-28",
+        "fund": 4.9295,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-31",
+        "fund": 1.3145,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-01",
+        "fund": 1.0855,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-02",
+        "fund": -1.3394,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-03",
+        "fund": 0.8365,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-04",
+        "fund": 1.6033,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-07",
+        "fund": 0.0647,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-08",
+        "fund": 0.2988,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-09",
+        "fund": 0.1145,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-10",
+        "fund": 0.5378,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-11",
+        "fund": -0.8764,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-14",
+        "fund": -1.5735,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-15",
+        "fund": -2.1361,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-16",
+        "fund": -1.3494,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-17",
+        "fund": -1.6083,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-18",
+        "fund": -0.2141,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-21",
+        "fund": -1.0755,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-22",
+        "fund": -1.7478,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-23",
+        "fund": -1.4092,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-24",
+        "fund": -2.5594,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-28",
+        "fund": -5.059,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-29",
+        "fund": -5.7362,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-30",
+        "fund": -4.5561,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-08",
+        "fund": -6.274,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-09",
+        "fund": -4.7951,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-12",
+        "fund": -5.0042,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-13",
+        "fund": -4.9295,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-14",
+        "fund": -5.8756,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-15",
+        "fund": -6.2491,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-16",
+        "fund": -5.4125,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-19",
+        "fund": -5.308,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-20",
+        "fund": -6.4134,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-21",
+        "fund": -6.9362,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-22",
+        "fund": -7.4441,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-23",
+        "fund": -9.2367,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-26",
+        "fund": -9.4657,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-27",
+        "fund": -9.5952,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-28",
+        "fund": -8.9479,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-29",
+        "fund": -8.9927,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-30",
+        "fund": -10.1578,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-02",
+        "fund": -12.0649,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-03",
+        "fund": -11.5521,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-04",
+        "fund": -9.1172,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-05",
+        "fund": -6.8715,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-06",
+        "fund": -8.6541,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-09",
+        "fund": -7.2698,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-10",
+        "fund": -7.0507,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-11",
+        "fund": -8.3354,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-12",
+        "fund": -10.4616,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-13",
+        "fund": -11.8857,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      }
+    ],
+    "sixMonth": [
+      {
+        "date": "2026-05-13",
+        "fund": 0,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-14",
+        "fund": -0.2042,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-15",
+        "fund": -2.7287,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-18",
+        "fund": -3.2665,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-19",
+        "fund": -3.3013,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-20",
+        "fund": -4.82,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-21",
+        "fund": -3.8739,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-22",
+        "fund": -3.9237,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-25",
+        "fund": -3.3511,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-26",
+        "fund": -3.9586,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-27",
+        "fund": -5.0939,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-28",
+        "fund": -7.4591,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-29",
+        "fund": -4.6607,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-01",
+        "fund": -5.0889,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-02",
+        "fund": -4.5561,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-03",
+        "fund": -5.796,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-04",
+        "fund": -5.8258,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-05",
+        "fund": -6.2192,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-08",
+        "fund": -9.4956,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-09",
+        "fund": -8.9329,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-10",
+        "fund": -11.9504,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-11",
+        "fund": -14.5297,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-12",
+        "fund": -12.8816,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-15",
+        "fund": -9.9637,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-16",
+        "fund": -9.5255,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-17",
+        "fund": -9.5305,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-18",
+        "fund": -10.0085,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-22",
+        "fund": -12.1595,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-23",
+        "fund": -14.0368,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-24",
+        "fund": -14.3704,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-25",
+        "fund": -16.9646,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-26",
+        "fund": -15.8741,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-29",
+        "fund": -15.182,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-30",
+        "fund": -16.1082,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-01",
+        "fund": -17.2484,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-02",
+        "fund": -14.9828,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-03",
+        "fund": -12.7372,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-06",
+        "fund": -13.0409,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-07",
+        "fund": -13.494,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-08",
+        "fund": -13.6583,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-09",
+        "fund": -14.1015,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-10",
+        "fund": -14.0716,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-13",
+        "fund": -15.3812,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-14",
+        "fund": -16.0584,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-15",
+        "fund": -16.0136,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-16",
+        "fund": -16.1231,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-17",
+        "fund": -16.7555,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-20",
+        "fund": -16.6459,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-21",
+        "fund": -15.0625,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-22",
+        "fund": -14.0766,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-23",
+        "fund": -14.1612,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-24",
+        "fund": -15.8393,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-27",
+        "fund": -14.5845,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-28",
+        "fund": -15.6999,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-29",
+        "fund": -15.8443,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-30",
+        "fund": -16.0534,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-31",
+        "fund": -15.3911,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-03",
+        "fund": -15.5604,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-04",
+        "fund": -15.5953,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-05",
+        "fund": -13.245,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-06",
+        "fund": -11.3927,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-07",
+        "fund": -10.4716,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-10",
+        "fund": -9.1471,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-11",
+        "fund": -8.8931,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-12",
+        "fund": -8.0217,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-13",
+        "fund": -8.5694,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-14",
+        "fund": -9.7097,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-17",
+        "fund": -8.3354,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-18",
+        "fund": -8.2358,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-19",
+        "fund": -9.3512,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-20",
+        "fund": -6.5827,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-21",
+        "fund": -5.0441,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-24",
+        "fund": -2.9926,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-25",
+        "fund": -3.1619,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-26",
+        "fund": -3.4009,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-27",
+        "fund": -4.098,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-28",
+        "fund": -3.9636,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-31",
+        "fund": -7.5786,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-01",
+        "fund": -7.8076,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-02",
+        "fund": -10.2325,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-03",
+        "fund": -8.0566,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-04",
+        "fund": -7.2898,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-07",
+        "fund": -8.8284,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-08",
+        "fund": -8.5943,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-09",
+        "fund": -8.7786,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-10",
+        "fund": -8.3553,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-11",
+        "fund": -9.7695,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-14",
+        "fund": -10.4666,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-15",
+        "fund": -11.0292,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-16",
+        "fund": -10.2425,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-17",
+        "fund": -10.5014,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-18",
+        "fund": -9.1072,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-21",
+        "fund": -9.9686,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-22",
+        "fund": -10.6409,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-23",
+        "fund": -10.3023,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-24",
+        "fund": -11.4525,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-28",
+        "fund": -13.9521,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-29",
+        "fund": -14.6293,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-30",
+        "fund": -13.4492,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-08",
+        "fund": -15.1671,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-09",
+        "fund": -13.6882,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-12",
+        "fund": -13.8973,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-13",
+        "fund": -13.8226,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-14",
+        "fund": -14.7687,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-15",
+        "fund": -15.1422,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-16",
+        "fund": -14.3056,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-19",
+        "fund": -14.2011,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-20",
+        "fund": -15.3065,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-21",
+        "fund": -15.8293,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-22",
+        "fund": -16.3372,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-23",
+        "fund": -18.1298,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-26",
+        "fund": -18.3588,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-27",
+        "fund": -18.4883,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-28",
+        "fund": -17.841,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-29",
+        "fund": -17.8858,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-30",
+        "fund": -19.0509,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-02",
+        "fund": -20.958,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-03",
+        "fund": -20.4452,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-04",
+        "fund": -18.0103,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-05",
+        "fund": -15.7646,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-06",
+        "fund": -17.5472,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-09",
+        "fund": -16.1629,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-10",
+        "fund": -15.9438,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-11",
+        "fund": -17.2285,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-12",
+        "fund": -19.3547,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-13",
+        "fund": -20.7788,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      }
+    ],
+    "oneYear": [
+      {
+        "date": "20\n2-51-11",
+        "fund": 0,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-17",
+        "fund": -2.3851,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-18",
+        "fund": -3.5104,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-19",
+        "fund": -1.6432,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-20",
+        "fund": -2.1461,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-21",
+        "fund": -2.9876,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-24",
+        "fund": -2.654,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-25",
+        "fund": -0.971,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-26",
+        "fund": -0.9759,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-27",
+        "fund": -0.966,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-28",
+        "fund": -0.3436,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-01",
+        "fund": 0.6722,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-02",
+        "fund": 0.244,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-03",
+        "fund": 0,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-04",
+        "fund": -0.2938,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-05",
+        "fund": 0.4232,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-08",
+        "fund": 0.1693,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-09",
+        "fund": -0.488,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-10",
+        "fund": -0.0398,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-11",
+        "fund": 0.1245,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-12",
+        "fund": 1.3793,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-15",
+        "fund": 2.7237,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-16",
+        "fund": 1.6531,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-17",
+        "fund": 2.4,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-18",
+        "fund": 2.4946,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-19",
+        "fund": 2.4648,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-22",
+        "fund": 4.3669,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-23",
+        "fund": 5.8756,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-24",
+        "fund": 6.0449,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-25",
+        "fund": 5.3926,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-26",
+        "fund": 6.1345,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-29",
+        "fund": 5.308,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-30",
+        "fund": 3.122,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-31",
+        "fund": 2.3602,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-05",
+        "fund": 4.332,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-06",
+        "fund": 5.3627,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-07",
+        "fund": 4.815,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-08",
+        "fund": 4.6507,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-09",
+        "fund": 5.4325,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-12",
+        "fund": 7.469,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-13",
+        "fund": 7.6781,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-14",
+        "fund": 8.9728,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-15",
+        "fund": 8.4848,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-16",
+        "fund": 8.4549,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-19",
+        "fund": 9.889,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-20",
+        "fund": 10.7454,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-21",
+        "fund": 14.1861,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-22",
+        "fund": 13.6583,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-23",
+        "fund": 16.4268,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-26",
+        "fund": 19.6186,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-27",
+        "fund": 19.8427,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-28",
+        "fund": 23.5124,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-29",
+        "fund": 30.3441,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-30",
+        "fund": 21.7647,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-02",
+        "fund": 5.6565,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-03",
+        "fund": 14.5347,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-04",
+        "fund": 19.6285,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-05",
+        "fund": 15.9986,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-06",
+        "fund": 14.2658,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-09",
+        "fund": 18.1845,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-10",
+        "fund": 17.6418,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-11",
+        "fund": 18.4136,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-12",
+        "fund": 18.1845,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-13",
+        "fund": 16.2028,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-24",
+        "fund": 20.5298,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-25",
+        "fund": 20.5846,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-26",
+        "fund": 20.1713,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-27",
+        "fund": 20.3256,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-02",
+        "fund": 25.2602,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-03",
+        "fund": 24.105,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-04",
+        "fund": 20.9879,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-05",
+        "fund": 20.734,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-06",
+        "fund": 19.8277,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-09",
+        "fund": 19.6136,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-10",
+        "fund": 20.6344,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-11",
+        "fund": 20.8833,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-12",
+        "fund": 20.47,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-13",
+        "fund": 18.9912,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-16",
+        "fund": 17.4227,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-17",
+        "fund": 17.1687,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-18",
+        "fund": 16.8899,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-19",
+        "fund": 11.6666,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-20",
+        "fund": 9.0674,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-23",
+        "fund": -1.21,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-24",
+        "fund": 2.6341,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-25",
+        "fund": 6.5777,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-26",
+        "fund": 4.3968,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-27",
+        "fund": 4.6208,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-30",
+        "fund": 6.259,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-31",
+        "fund": 6.8964,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-01",
+        "fund": 10.118,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-02",
+        "fund": 7.4292,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-03",
+        "fund": 8.4549,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-07",
+        "fund": 8.3354,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-08",
+        "fund": 11.2234,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-09",
+        "fund": 9.152,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-10",
+        "fund": 9.874,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-13",
+        "fund": 9.4109,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-14",
+        "fund": 10.3172,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-15",
+        "fund": 10.8798,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-16",
+        "fund": 11.1935,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-17",
+        "fund": 10.4168,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-20",
+        "fund": 10.5462,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-21",
+        "fund": 10.2176,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-22",
+        "fund": 10.123,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-23",
+        "fund": 9.0624,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-24",
+        "fund": 8.2607,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-27",
+        "fund": 8.9628,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-28",
+        "fund": 7.3047,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-29",
+        "fund": 6.1047,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-30",
+        "fund": 6.3437,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-06",
+        "fund": 7.718,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-07",
+        "fund": 9.0275,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-08",
+        "fund": 8.7686,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-11",
+        "fund": 7.6532,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-12",
+        "fund": 8.0366,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-13",
+        "fund": 8.0267,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-14",
+        "fund": 7.8225,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-15",
+        "fund": 5.298,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-18",
+        "fund": 4.7602,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-19",
+        "fund": 4.7254,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-20",
+        "fund": 3.2067,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-21",
+        "fund": 4.1528,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-22",
+        "fund": 4.103,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-25",
+        "fund": 4.6756,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-26",
+        "fund": 4.0681,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-27",
+        "fund": 2.9328,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-28",
+        "fund": 0.5676,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-29",
+        "fund": 3.366,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-01",
+        "fund": 2.9378,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-02",
+        "fund": 3.4706,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-03",
+        "fund": 2.2307,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-04",
+        "fund": 2.2009,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-05",
+        "fund": 1.8075,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-08",
+        "fund": -1.4689,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-09",
+        "fund": -0.9062,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-10",
+        "fund": -3.9237,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-11",
+        "fund": -6.503,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-12",
+        "fund": -4.8549,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-15",
+        "fund": -1.937,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-16",
+        "fund": -1.4988,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-17",
+        "fund": -1.5038,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-18",
+        "fund": -1.9818,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-22",
+        "fund": -4.1328,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-23",
+        "fund": -6.0101,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-24",
+        "fund": -6.3437,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-25",
+        "fund": -8.9379,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-26",
+        "fund": -7.8474,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-29",
+        "fund": -7.1553,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-30",
+        "fund": -8.0815,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-01",
+        "fund": -9.2217,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-02",
+        "fund": -6.9561,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-03",
+        "fund": -4.7105,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-06",
+        "fund": -5.0142,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-07",
+        "fund": -5.4673,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-08",
+        "fund": -5.6316,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-09",
+        "fund": -6.0748,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-10",
+        "fund": -6.0449,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-13",
+        "fund": -7.3545,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-14",
+        "fund": -8.0317,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-15",
+        "fund": -7.9869,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-16",
+        "fund": -8.0964,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-17",
+        "fund": -8.7288,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-20",
+        "fund": -8.6192,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-21",
+        "fund": -7.0358,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-22",
+        "fund": -6.0499,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-23",
+        "fund": -6.1345,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-24",
+        "fund": -7.8126,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-27",
+        "fund": -6.5578,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-28",
+        "fund": -7.6732,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-29",
+        "fund": -7.8176,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-30",
+        "fund": -8.0267,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-31",
+        "fund": -7.3644,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-03",
+        "fund": -7.5337,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-04",
+        "fund": -7.5686,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-05",
+        "fund": -5.2183,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-06",
+        "fund": -3.366,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-07",
+        "fund": -2.4449,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-10",
+        "fund": -1.1204,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-11",
+        "fund": -0.8664,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-12",
+        "fund": 0.005,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-13",
+        "fund": -0.5427,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-14",
+        "fund": -1.683,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-17",
+        "fund": -0.3087,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-18",
+        "fund": -0.2091,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-19",
+        "fund": -1.3245,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-20",
+        "fund": 1.444,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-21",
+        "fund": 2.9826,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-24",
+        "fund": 5.0341,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-25",
+        "fund": 4.8648,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-26",
+        "fund": 4.6258,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-27",
+        "fund": 3.9287,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-28",
+        "fund": 4.0631,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-31",
+        "fund": 0.4481,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-01",
+        "fund": 0.2191,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-02",
+        "fund": -2.2058,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-03",
+        "fund": -0.0299,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-04",
+        "fund": 0.7369,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-07",
+        "fund": -0.8017,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-08",
+        "fund": -0.5676,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-09",
+        "fund": -0.7519,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-10",
+        "fund": -0.3286,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-11",
+        "fund": -1.7428,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-14",
+        "fund": -2.4399,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-15",
+        "fund": -3.0025,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-16",
+        "fund": -2.2158,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-17",
+        "fund": -2.4747,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-18",
+        "fund": -1.0805,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-21",
+        "fund": -1.9419,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-22",
+        "fund": -2.6142,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-23",
+        "fund": -2.2756,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-24",
+        "fund": -3.4258,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-28",
+        "fund": -5.9254,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-29",
+        "fund": -6.6026,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-30",
+        "fund": -5.4225,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-08",
+        "fund": -7.1404,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-09",
+        "fund": -5.6615,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-12",
+        "fund": -5.8706,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-13",
+        "fund": -5.7959,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-14",
+        "fund": -6.742,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-15",
+        "fund": -7.1155,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-16",
+        "fund": -6.2789,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-19",
+        "fund": -6.1744,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-20",
+        "fund": -7.2798,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-21",
+        "fund": -7.8026,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-22",
+        "fund": -8.3105,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-23",
+        "fund": -10.1031,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-26",
+        "fund": -10.3321,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-27",
+        "fund": -10.4616,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-28",
+        "fund": -9.8143,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-29",
+        "fund": -9.8591,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-30",
+        "fund": -11.0242,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-02",
+        "fund": -12.9313,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-03",
+        "fund": -12.4185,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-04",
+        "fund": -9.9836,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-05",
+        "fund": -7.7379,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-06",
+        "fund": -9.5205,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-09",
+        "fund": -8.1362,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-10",
+        "fund": -7.9171,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-11",
+        "fund": -9.2018,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-12",
+        "fund": -11.328,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-13",
+        "fund": -12.7521,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      }
+    ],
+    "threeYear": [
+      {
+        "date": "20\n2-51-11",
+        "fund": 0,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-17",
+        "fund": -2.3851,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-18",
+        "fund": -3.5104,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-19",
+        "fund": -1.6432,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-20",
+        "fund": -2.1461,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-21",
+        "fund": -2.9876,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-24",
+        "fund": -2.654,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-25",
+        "fund": -0.971,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-26",
+        "fund": -0.9759,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-27",
+        "fund": -0.966,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-11-28",
+        "fund": -0.3436,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-01",
+        "fund": 0.6722,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-02",
+        "fund": 0.244,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-03",
+        "fund": 0,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-04",
+        "fund": -0.2938,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-05",
+        "fund": 0.4232,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-08",
+        "fund": 0.1693,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-09",
+        "fund": -0.488,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-10",
+        "fund": -0.0398,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-11",
+        "fund": 0.1245,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-12",
+        "fund": 1.3793,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-15",
+        "fund": 2.7237,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-16",
+        "fund": 1.6531,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-17",
+        "fund": 2.4,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-18",
+        "fund": 2.4946,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-19",
+        "fund": 2.4648,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-22",
+        "fund": 4.3669,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-23",
+        "fund": 5.8756,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-24",
+        "fund": 6.0449,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-25",
+        "fund": 5.3926,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-26",
+        "fund": 6.1345,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-29",
+        "fund": 5.308,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-30",
+        "fund": 3.122,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2025-12-31",
+        "fund": 2.3602,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-05",
+        "fund": 4.332,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-06",
+        "fund": 5.3627,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-07",
+        "fund": 4.815,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-08",
+        "fund": 4.6507,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-09",
+        "fund": 5.4325,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-12",
+        "fund": 7.469,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-13",
+        "fund": 7.6781,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-14",
+        "fund": 8.9728,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-15",
+        "fund": 8.4848,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-16",
+        "fund": 8.4549,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-19",
+        "fund": 9.889,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-20",
+        "fund": 10.7454,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-21",
+        "fund": 14.1861,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-22",
+        "fund": 13.6583,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-23",
+        "fund": 16.4268,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-26",
+        "fund": 19.6186,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-27",
+        "fund": 19.8427,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-28",
+        "fund": 23.5124,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-29",
+        "fund": 30.3441,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-01-30",
+        "fund": 21.7647,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-02",
+        "fund": 5.6565,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-03",
+        "fund": 14.5347,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-04",
+        "fund": 19.6285,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-05",
+        "fund": 15.9986,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-06",
+        "fund": 14.2658,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-09",
+        "fund": 18.1845,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-10",
+        "fund": 17.6418,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-11",
+        "fund": 18.4136,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-12",
+        "fund": 18.1845,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-13",
+        "fund": 16.2028,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-24",
+        "fund": 20.5298,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-25",
+        "fund": 20.5846,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-26",
+        "fund": 20.1713,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-02-27",
+        "fund": 20.3256,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-02",
+        "fund": 25.2602,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-03",
+        "fund": 24.105,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-04",
+        "fund": 20.9879,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-05",
+        "fund": 20.734,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-06",
+        "fund": 19.8277,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-09",
+        "fund": 19.6136,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-10",
+        "fund": 20.6344,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-11",
+        "fund": 20.8833,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-12",
+        "fund": 20.47,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-13",
+        "fund": 18.9912,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-16",
+        "fund": 17.4227,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-17",
+        "fund": 17.1687,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-18",
+        "fund": 16.8899,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-19",
+        "fund": 11.6666,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-20",
+        "fund": 9.0674,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-23",
+        "fund": -1.21,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-24",
+        "fund": 2.6341,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-25",
+        "fund": 6.5777,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-26",
+        "fund": 4.3968,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-27",
+        "fund": 4.6208,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-30",
+        "fund": 6.259,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-03-31",
+        "fund": 6.8964,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-01",
+        "fund": 10.118,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-02",
+        "fund": 7.4292,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-03",
+        "fund": 8.4549,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-07",
+        "fund": 8.3354,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-08",
+        "fund": 11.2234,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-09",
+        "fund": 9.152,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-10",
+        "fund": 9.874,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-13",
+        "fund": 9.4109,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-14",
+        "fund": 10.3172,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-15",
+        "fund": 10.8798,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-16",
+        "fund": 11.1935,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-17",
+        "fund": 10.4168,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-20",
+        "fund": 10.5462,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-21",
+        "fund": 10.2176,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-22",
+        "fund": 10.123,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-23",
+        "fund": 9.0624,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-24",
+        "fund": 8.2607,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-27",
+        "fund": 8.9628,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-28",
+        "fund": 7.3047,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-29",
+        "fund": 6.1047,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-04-30",
+        "fund": 6.3437,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-06",
+        "fund": 7.718,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-07",
+        "fund": 9.0275,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-08",
+        "fund": 8.7686,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-11",
+        "fund": 7.6532,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-12",
+        "fund": 8.0366,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-13",
+        "fund": 8.0267,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-14",
+        "fund": 7.8225,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-15",
+        "fund": 5.298,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-18",
+        "fund": 4.7602,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-19",
+        "fund": 4.7254,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-20",
+        "fund": 3.2067,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-21",
+        "fund": 4.1528,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-22",
+        "fund": 4.103,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-25",
+        "fund": 4.6756,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-26",
+        "fund": 4.0681,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-27",
+        "fund": 2.9328,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-28",
+        "fund": 0.5676,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-05-29",
+        "fund": 3.366,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-01",
+        "fund": 2.9378,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-02",
+        "fund": 3.4706,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-03",
+        "fund": 2.2307,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-04",
+        "fund": 2.2009,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-05",
+        "fund": 1.8075,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-08",
+        "fund": -1.4689,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-09",
+        "fund": -0.9062,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-10",
+        "fund": -3.9237,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-11",
+        "fund": -6.503,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-12",
+        "fund": -4.8549,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-15",
+        "fund": -1.937,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-16",
+        "fund": -1.4988,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-17",
+        "fund": -1.5038,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-18",
+        "fund": -1.9818,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-22",
+        "fund": -4.1328,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-23",
+        "fund": -6.0101,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-24",
+        "fund": -6.3437,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-25",
+        "fund": -8.9379,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-26",
+        "fund": -7.8474,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-29",
+        "fund": -7.1553,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-06-30",
+        "fund": -8.0815,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-01",
+        "fund": -9.2217,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-02",
+        "fund": -6.9561,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-03",
+        "fund": -4.7105,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-06",
+        "fund": -5.0142,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-07",
+        "fund": -5.4673,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-08",
+        "fund": -5.6316,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-09",
+        "fund": -6.0748,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-10",
+        "fund": -6.0449,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-13",
+        "fund": -7.3545,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-14",
+        "fund": -8.0317,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-15",
+        "fund": -7.9869,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-16",
+        "fund": -8.0964,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-17",
+        "fund": -8.7288,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-20",
+        "fund": -8.6192,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-21",
+        "fund": -7.0358,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-22",
+        "fund": -6.0499,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-23",
+        "fund": -6.1345,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-24",
+        "fund": -7.8126,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-27",
+        "fund": -6.5578,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-28",
+        "fund": -7.6732,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-29",
+        "fund": -7.8176,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-30",
+        "fund": -8.0267,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-07-31",
+        "fund": -7.3644,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-03",
+        "fund": -7.5337,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-04",
+        "fund": -7.5686,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-05",
+        "fund": -5.2183,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-06",
+        "fund": -3.366,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-07",
+        "fund": -2.4449,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-10",
+        "fund": -1.1204,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-11",
+        "fund": -0.8664,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-12",
+        "fund": 0.005,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-13",
+        "fund": -0.5427,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-14",
+        "fund": -1.683,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-17",
+        "fund": -0.3087,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-18",
+        "fund": -0.2091,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-19",
+        "fund": -1.3245,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-20",
+        "fund": 1.444,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-21",
+        "fund": 2.9826,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-24",
+        "fund": 5.0341,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-25",
+        "fund": 4.8648,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-26",
+        "fund": 4.6258,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-27",
+        "fund": 3.9287,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-28",
+        "fund": 4.0631,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-08-31",
+        "fund": 0.4481,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-01",
+        "fund": 0.2191,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-02",
+        "fund": -2.2058,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-03",
+        "fund": -0.0299,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-04",
+        "fund": 0.7369,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-07",
+        "fund": -0.8017,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-08",
+        "fund": -0.5676,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-09",
+        "fund": -0.7519,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-10",
+        "fund": -0.3286,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-11",
+        "fund": -1.7428,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-14",
+        "fund": -2.4399,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-15",
+        "fund": -3.0025,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-16",
+        "fund": -2.2158,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-17",
+        "fund": -2.4747,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-18",
+        "fund": -1.0805,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-21",
+        "fund": -1.9419,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-22",
+        "fund": -2.6142,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-23",
+        "fund": -2.2756,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-24",
+        "fund": -3.4258,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-28",
+        "fund": -5.9254,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-29",
+        "fund": -6.6026,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-09-30",
+        "fund": -5.4225,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-08",
+        "fund": -7.1404,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-09",
+        "fund": -5.6615,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-12",
+        "fund": -5.8706,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-13",
+        "fund": -5.7959,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-14",
+        "fund": -6.742,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-15",
+        "fund": -7.1155,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-16",
+        "fund": -6.2789,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-19",
+        "fund": -6.1744,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-20",
+        "fund": -7.2798,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-21",
+        "fund": -7.8026,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-22",
+        "fund": -8.3105,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-23",
+        "fund": -10.1031,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-26",
+        "fund": -10.3321,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-27",
+        "fund": -10.4616,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-28",
+        "fund": -9.8143,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-29",
+        "fund": -9.8591,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-10-30",
+        "fund": -11.0242,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-02",
+        "fund": -12.9313,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-03",
+        "fund": -12.4185,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-04",
+        "fund": -9.9836,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-05",
+        "fund": -7.7379,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-06",
+        "fund": -9.5205,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-09",
+        "fund": -8.1362,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-10",
+        "fund": -7.9171,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-11",
+        "fund": -9.2018,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-12",
+        "fund": -11.328,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      },
+      {
+        "date": "2026-11-13",
+        "fund": -12.7521,
+        "track": null,
+        "peer": null,
+        "hs300": null
+      }
+    ]
+  },
+  "drawdown": [
+    {
+      "date": "20\n2-51-11",
+      "dd": 0
+    },
+    {
+      "date": "2025-11-17",
+      "dd": -2.39
+    },
+    {
+      "date": "2025-11-18",
+      "dd": -3.51
+    },
+    {
+      "date": "2025-11-19",
+      "dd": -1.64
+    },
+    {
+      "date": "2025-11-20",
+      "dd": -2.15
+    },
+    {
+      "date": "2025-11-21",
+      "dd": -2.99
+    },
+    {
+      "date": "2025-11-24",
+      "dd": -2.65
+    },
+    {
+      "date": "2025-11-25",
+      "dd": -0.97
+    },
+    {
+      "date": "2025-11-26",
+      "dd": -0.98
+    },
+    {
+      "date": "2025-11-27",
+      "dd": -0.97
+    },
+    {
+      "date": "2025-11-28",
+      "dd": -0.34
+    },
+    {
+      "date": "2025-12-01",
+      "dd": 0
+    },
+    {
+      "date": "2025-12-02",
+      "dd": -0.43
+    },
+    {
+      "date": "2025-12-03",
+      "dd": -0.67
+    },
+    {
+      "date": "2025-12-04",
+      "dd": -0.96
+    },
+    {
+      "date": "2025-12-05",
+      "dd": -0.25
+    },
+    {
+      "date": "2025-12-08",
+      "dd": -0.5
+    },
+    {
+      "date": "2025-12-09",
+      "dd": -1.15
+    },
+    {
+      "date": "2025-12-10",
+      "dd": -0.71
+    },
+    {
+      "date": "2025-12-11",
+      "dd": -0.54
+    },
+    {
+      "date": "2025-12-12",
+      "dd": 0
+    },
+    {
+      "date": "2025-12-15",
+      "dd": 0
+    },
+    {
+      "date": "2025-12-16",
+      "dd": -1.04
+    },
+    {
+      "date": "2025-12-17",
+      "dd": -0.32
+    },
+    {
+      "date": "2025-12-18",
+      "dd": -0.22
+    },
+    {
+      "date": "2025-12-19",
+      "dd": -0.25
+    },
+    {
+      "date": "2025-12-22",
+      "dd": 0
+    },
+    {
+      "date": "2025-12-23",
+      "dd": 0
+    },
+    {
+      "date": "2025-12-24",
+      "dd": 0
+    },
+    {
+      "date": "2025-12-25",
+      "dd": -0.62
+    },
+    {
+      "date": "2025-12-26",
+      "dd": 0
+    },
+    {
+      "date": "2025-12-29",
+      "dd": -0.78
+    },
+    {
+      "date": "2025-12-30",
+      "dd": -2.84
+    },
+    {
+      "date": "2025-12-31",
+      "dd": -3.56
+    },
+    {
+      "date": "2026-01-05",
+      "dd": -1.7
+    },
+    {
+      "date": "2026-01-06",
+      "dd": -0.73
+    },
+    {
+      "date": "2026-01-07",
+      "dd": -1.24
+    },
+    {
+      "date": "2026-01-08",
+      "dd": -1.4
+    },
+    {
+      "date": "2026-01-09",
+      "dd": -0.66
+    },
+    {
+      "date": "2026-01-12",
+      "dd": 0
+    },
+    {
+      "date": "2026-01-13",
+      "dd": 0
+    },
+    {
+      "date": "2026-01-14",
+      "dd": 0
+    },
+    {
+      "date": "2026-01-15",
+      "dd": -0.45
+    },
+    {
+      "date": "2026-01-16",
+      "dd": -0.48
+    },
+    {
+      "date": "2026-01-19",
+      "dd": 0
+    },
+    {
+      "date": "2026-01-20",
+      "dd": 0
+    },
+    {
+      "date": "2026-01-21",
+      "dd": 0
+    },
+    {
+      "date": "2026-01-22",
+      "dd": -0.46
+    },
+    {
+      "date": "2026-01-23",
+      "dd": 0
+    },
+    {
+      "date": "2026-01-26",
+      "dd": 0
+    },
+    {
+      "date": "2026-01-27",
+      "dd": 0
+    },
+    {
+      "date": "2026-01-28",
+      "dd": 0
+    },
+    {
+      "date": "2026-01-29",
+      "dd": 0
+    },
+    {
+      "date": "2026-01-30",
+      "dd": -6.58
+    },
+    {
+      "date": "2026-02-02",
+      "dd": -18.94
+    },
+    {
+      "date": "2026-02-03",
+      "dd": -12.13
+    },
+    {
+      "date": "2026-02-04",
+      "dd": -8.22
+    },
+    {
+      "date": "2026-02-05",
+      "dd": -11.01
+    },
+    {
+      "date": "2026-02-06",
+      "dd": -12.34
+    },
+    {
+      "date": "2026-02-09",
+      "dd": -9.33
+    },
+    {
+      "date": "2026-02-10",
+      "dd": -9.75
+    },
+    {
+      "date": "2026-02-11",
+      "dd": -9.15
+    },
+    {
+      "date": "2026-02-12",
+      "dd": -9.33
+    },
+    {
+      "date": "2026-02-13",
+      "dd": -10.85
+    },
+    {
+      "date": "2026-02-24",
+      "dd": -7.53
+    },
+    {
+      "date": "2026-02-25",
+      "dd": -7.49
+    },
+    {
+      "date": "2026-02-26",
+      "dd": -7.8
+    },
+    {
+      "date": "2026-02-27",
+      "dd": -7.69
+    },
+    {
+      "date": "2026-03-02",
+      "dd": -3.9
+    },
+    {
+      "date": "2026-03-03",
+      "dd": -4.79
+    },
+    {
+      "date": "2026-03-04",
+      "dd": -7.18
+    },
+    {
+      "date": "2026-03-05",
+      "dd": -7.37
+    },
+    {
+      "date": "2026-03-06",
+      "dd": -8.07
+    },
+    {
+      "date": "2026-03-09",
+      "dd": -8.23
+    },
+    {
+      "date": "2026-03-10",
+      "dd": -7.45
+    },
+    {
+      "date": "2026-03-11",
+      "dd": -7.26
+    },
+    {
+      "date": "2026-03-12",
+      "dd": -7.58
+    },
+    {
+      "date": "2026-03-13",
+      "dd": -8.71
+    },
+    {
+      "date": "2026-03-16",
+      "dd": -9.91
+    },
+    {
+      "date": "2026-03-17",
+      "dd": -10.11
+    },
+    {
+      "date": "2026-03-18",
+      "dd": -10.32
+    },
+    {
+      "date": "2026-03-19",
+      "dd": -14.33
+    },
+    {
+      "date": "2026-03-20",
+      "dd": -16.32
+    },
+    {
+      "date": "2026-03-23",
+      "dd": -24.21
+    },
+    {
+      "date": "2026-03-24",
+      "dd": -21.26
+    },
+    {
+      "date": "2026-03-25",
+      "dd": -18.23
+    },
+    {
+      "date": "2026-03-26",
+      "dd": -19.91
+    },
+    {
+      "date": "2026-03-27",
+      "dd": -19.73
+    },
+    {
+      "date": "2026-03-30",
+      "dd": -18.48
+    },
+    {
+      "date": "2026-03-31",
+      "dd": -17.99
+    },
+    {
+      "date": "2026-04-01",
+      "dd": -15.52
+    },
+    {
+      "date": "2026-04-02",
+      "dd": -17.58
+    },
+    {
+      "date": "2026-04-03",
+      "dd": -16.79
+    },
+    {
+      "date": "2026-04-07",
+      "dd": -16.89
+    },
+    {
+      "date": "2026-04-08",
+      "dd": -14.67
+    },
+    {
+      "date": "2026-04-09",
+      "dd": -16.26
+    },
+    {
+      "date": "2026-04-10",
+      "dd": -15.7
+    },
+    {
+      "date": "2026-04-13",
+      "dd": -16.06
+    },
+    {
+      "date": "2026-04-14",
+      "dd": -15.36
+    },
+    {
+      "date": "2026-04-15",
+      "dd": -14.93
+    },
+    {
+      "date": "2026-04-16",
+      "dd": -14.69
+    },
+    {
+      "date": "2026-04-17",
+      "dd": -15.29
+    },
+    {
+      "date": "2026-04-20",
+      "dd": -15.19
+    },
+    {
+      "date": "2026-04-21",
+      "dd": -15.44
+    },
+    {
+      "date": "2026-04-22",
+      "dd": -15.51
+    },
+    {
+      "date": "2026-04-23",
+      "dd": -16.33
+    },
+    {
+      "date": "2026-04-24",
+      "dd": -16.94
+    },
+    {
+      "date": "2026-04-27",
+      "dd": -16.4
+    },
+    {
+      "date": "2026-04-28",
+      "dd": -17.68
+    },
+    {
+      "date": "2026-04-29",
+      "dd": -18.6
+    },
+    {
+      "date": "2026-04-30",
+      "dd": -18.41
+    },
+    {
+      "date": "2026-05-06",
+      "dd": -17.36
+    },
+    {
+      "date": "2026-05-07",
+      "dd": -16.35
+    },
+    {
+      "date": "2026-05-08",
+      "dd": -16.55
+    },
+    {
+      "date": "2026-05-11",
+      "dd": -17.41
+    },
+    {
+      "date": "2026-05-12",
+      "dd": -17.11
+    },
+    {
+      "date": "2026-05-13",
+      "dd": -17.12
+    },
+    {
+      "date": "2026-05-14",
+      "dd": -17.28
+    },
+    {
+      "date": "2026-05-15",
+      "dd": -19.22
+    },
+    {
+      "date": "2026-05-18",
+      "dd": -19.63
+    },
+    {
+      "date": "2026-05-19",
+      "dd": -19.65
+    },
+    {
+      "date": "2026-05-20",
+      "dd": -20.82
+    },
+    {
+      "date": "2026-05-21",
+      "dd": -20.09
+    },
+    {
+      "date": "2026-05-22",
+      "dd": -20.13
+    },
+    {
+      "date": "2026-05-25",
+      "dd": -19.69
+    },
+    {
+      "date": "2026-05-26",
+      "dd": -20.16
+    },
+    {
+      "date": "2026-05-27",
+      "dd": -21.03
+    },
+    {
+      "date": "2026-05-28",
+      "dd": -22.84
+    },
+    {
+      "date": "2026-05-29",
+      "dd": -20.7
+    },
+    {
+      "date": "2026-06-01",
+      "dd": -21.03
+    },
+    {
+      "date": "2026-06-02",
+      "dd": -20.62
+    },
+    {
+      "date": "2026-06-03",
+      "dd": -21.57
+    },
+    {
+      "date": "2026-06-04",
+      "dd": -21.59
+    },
+    {
+      "date": "2026-06-05",
+      "dd": -21.89
+    },
+    {
+      "date": "2026-06-08",
+      "dd": -24.41
+    },
+    {
+      "date": "2026-06-09",
+      "dd": -23.98
+    },
+    {
+      "date": "2026-06-10",
+      "dd": -26.29
+    },
+    {
+      "date": "2026-06-11",
+      "dd": -28.27
+    },
+    {
+      "date": "2026-06-12",
+      "dd": -27
+    },
+    {
+      "date": "2026-06-15",
+      "dd": -24.77
+    },
+    {
+      "date": "2026-06-16",
+      "dd": -24.43
+    },
+    {
+      "date": "2026-06-17",
+      "dd": -24.43
+    },
+    {
+      "date": "2026-06-18",
+      "dd": -24.8
+    },
+    {
+      "date": "2026-06-22",
+      "dd": -26.45
+    },
+    {
+      "date": "2026-06-23",
+      "dd": -27.89
+    },
+    {
+      "date": "2026-06-24",
+      "dd": -28.15
+    },
+    {
+      "date": "2026-06-25",
+      "dd": -30.14
+    },
+    {
+      "date": "2026-06-26",
+      "dd": -29.3
+    },
+    {
+      "date": "2026-06-29",
+      "dd": -28.77
+    },
+    {
+      "date": "2026-06-30",
+      "dd": -29.48
+    },
+    {
+      "date": "2026-07-01",
+      "dd": -30.35
+    },
+    {
+      "date": "2026-07-02",
+      "dd": -28.62
+    },
+    {
+      "date": "2026-07-03",
+      "dd": -26.89
+    },
+    {
+      "date": "2026-07-06",
+      "dd": -27.13
+    },
+    {
+      "date": "2026-07-07",
+      "dd": -27.47
+    },
+    {
+      "date": "2026-07-08",
+      "dd": -27.6
+    },
+    {
+      "date": "2026-07-09",
+      "dd": -27.94
+    },
+    {
+      "date": "2026-07-10",
+      "dd": -27.92
+    },
+    {
+      "date": "2026-07-13",
+      "dd": -28.92
+    },
+    {
+      "date": "2026-07-14",
+      "dd": -29.44
+    },
+    {
+      "date": "2026-07-15",
+      "dd": -29.41
+    },
+    {
+      "date": "2026-07-16",
+      "dd": -29.49
+    },
+    {
+      "date": "2026-07-17",
+      "dd": -29.98
+    },
+    {
+      "date": "2026-07-20",
+      "dd": -29.89
+    },
+    {
+      "date": "2026-07-21",
+      "dd": -28.68
+    },
+    {
+      "date": "2026-07-22",
+      "dd": -27.92
+    },
+    {
+      "date": "2026-07-23",
+      "dd": -27.99
+    },
+    {
+      "date": "2026-07-24",
+      "dd": -29.27
+    },
+    {
+      "date": "2026-07-27",
+      "dd": -28.31
+    },
+    {
+      "date": "2026-07-28",
+      "dd": -29.17
+    },
+    {
+      "date": "2026-07-29",
+      "dd": -29.28
+    },
+    {
+      "date": "2026-07-30",
+      "dd": -29.44
+    },
+    {
+      "date": "2026-07-31",
+      "dd": -28.93
+    },
+    {
+      "date": "2026-08-03",
+      "dd": -29.06
+    },
+    {
+      "date": "2026-08-04",
+      "dd": -29.09
+    },
+    {
+      "date": "2026-08-05",
+      "dd": -27.28
+    },
+    {
+      "date": "2026-08-06",
+      "dd": -25.86
+    },
+    {
+      "date": "2026-08-07",
+      "dd": -25.16
+    },
+    {
+      "date": "2026-08-10",
+      "dd": -24.14
+    },
+    {
+      "date": "2026-08-11",
+      "dd": -23.94
+    },
+    {
+      "date": "2026-08-12",
+      "dd": -23.28
+    },
+    {
+      "date": "2026-08-13",
+      "dd": -23.7
+    },
+    {
+      "date": "2026-08-14",
+      "dd": -24.57
+    },
+    {
+      "date": "2026-08-17",
+      "dd": -23.52
+    },
+    {
+      "date": "2026-08-18",
+      "dd": -23.44
+    },
+    {
+      "date": "2026-08-19",
+      "dd": -24.3
+    },
+    {
+      "date": "2026-08-20",
+      "dd": -22.17
+    },
+    {
+      "date": "2026-08-21",
+      "dd": -20.99
+    },
+    {
+      "date": "2026-08-24",
+      "dd": -19.42
+    },
+    {
+      "date": "2026-08-25",
+      "dd": -19.55
+    },
+    {
+      "date": "2026-08-26",
+      "dd": -19.73
+    },
+    {
+      "date": "2026-08-27",
+      "dd": -20.27
+    },
+    {
+      "date": "2026-08-28",
+      "dd": -20.16
+    },
+    {
+      "date": "2026-08-31",
+      "dd": -22.94
+    },
+    {
+      "date": "2026-09-01",
+      "dd": -23.11
+    },
+    {
+      "date": "2026-09-02",
+      "dd": -24.97
+    },
+    {
+      "date": "2026-09-03",
+      "dd": -23.3
+    },
+    {
+      "date": "2026-09-04",
+      "dd": -22.71
+    },
+    {
+      "date": "2026-09-07",
+      "dd": -23.9
+    },
+    {
+      "date": "2026-09-08",
+      "dd": -23.72
+    },
+    {
+      "date": "2026-09-09",
+      "dd": -23.86
+    },
+    {
+      "date": "2026-09-10",
+      "dd": -23.53
+    },
+    {
+      "date": "2026-09-11",
+      "dd": -24.62
+    },
+    {
+      "date": "2026-09-14",
+      "dd": -25.15
+    },
+    {
+      "date": "2026-09-15",
+      "dd": -25.58
+    },
+    {
+      "date": "2026-09-16",
+      "dd": -24.98
+    },
+    {
+      "date": "2026-09-17",
+      "dd": -25.18
+    },
+    {
+      "date": "2026-09-18",
+      "dd": -24.11
+    },
+    {
+      "date": "2026-09-21",
+      "dd": -24.77
+    },
+    {
+      "date": "2026-09-22",
+      "dd": -25.29
+    },
+    {
+      "date": "2026-09-23",
+      "dd": -25.03
+    },
+    {
+      "date": "2026-09-24",
+      "dd": -25.91
+    },
+    {
+      "date": "2026-09-28",
+      "dd": -27.83
+    },
+    {
+      "date": "2026-09-29",
+      "dd": -28.35
+    },
+    {
+      "date": "2026-09-30",
+      "dd": -27.44
+    },
+    {
+      "date": "2026-10-08",
+      "dd": -28.76
+    },
+    {
+      "date": "2026-10-09",
+      "dd": -27.62
+    },
+    {
+      "date": "2026-10-12",
+      "dd": -27.78
+    },
+    {
+      "date": "2026-10-13",
+      "dd": -27.73
+    },
+    {
+      "date": "2026-10-14",
+      "dd": -28.45
+    },
+    {
+      "date": "2026-10-15",
+      "dd": -28.74
+    },
+    {
+      "date": "2026-10-16",
+      "dd": -28.1
+    },
+    {
+      "date": "2026-10-19",
+      "dd": -28.02
+    },
+    {
+      "date": "2026-10-20",
+      "dd": -28.87
+    },
+    {
+      "date": "2026-10-21",
+      "dd": -29.27
+    },
+    {
+      "date": "2026-10-22",
+      "dd": -29.66
+    },
+    {
+      "date": "2026-10-23",
+      "dd": -31.03
+    },
+    {
+      "date": "2026-10-26",
+      "dd": -31.21
+    },
+    {
+      "date": "2026-10-27",
+      "dd": -31.31
+    },
+    {
+      "date": "2026-10-28",
+      "dd": -30.81
+    },
+    {
+      "date": "2026-10-29",
+      "dd": -30.84
+    },
+    {
+      "date": "2026-10-30",
+      "dd": -31.74
+    },
+    {
+      "date": "2026-11-02",
+      "dd": -33.2
+    },
+    {
+      "date": "2026-11-03",
+      "dd": -32.81
+    },
+    {
+      "date": "2026-11-04",
+      "dd": -30.94
+    },
+    {
+      "date": "2026-11-05",
+      "dd": -29.22
+    },
+    {
+      "date": "2026-11-06",
+      "dd": -30.58
+    },
+    {
+      "date": "2026-11-09",
+      "dd": -29.52
+    },
+    {
+      "date": "2026-11-10",
+      "dd": -29.35
+    },
+    {
+      "date": "2026-11-11",
+      "dd": -30.34
+    },
+    {
+      "date": "2026-11-12",
+      "dd": -31.97
+    },
+    {
+      "date": "2026-11-13",
+      "dd": -33.06
+    }
+  ],
+  "maxDrawdown": {
+    "pct": -33.2,
+    "from": "2026-01-29",
+    "to": "2026-11-02"
+  },
+  "ranks": [],
+  "scale": [],
+  "holdings": [],
+  "investor": {
+    "holderDate": "",
+    "personalPct": null,
+    "institutionPct": null,
+    "sharesText": "—"
+  },
+  "buckets": [
+    {
+      "rangeLabel": "<-20%",
+      "holderPct": 0.2631,
+      "avgHoldDays": 173,
+      "avgTradeFreq": 1.72
+    },
+    {
+      "rangeLabel": "-20%~-10%",
+      "holderPct": 0.4812,
+      "avgHoldDays": 140,
+      "avgTradeFreq": 1.58
+    },
+    {
+      "rangeLabel": "-10%~0%",
+      "holderPct": 0.2477,
+      "avgHoldDays": 60,
+      "avgTradeFreq": 1.25
+    },
+    {
+      "rangeLabel": "0%~+10%",
+      "holderPct": 0.008,
+      "avgHoldDays": 9,
+      "avgTradeFreq": 1.04
+    },
+    {
+      "rangeLabel": "+10%~+20%",
+      "holderPct": 0,
+      "avgHoldDays": 0,
+      "avgTradeFreq": 1
+    },
+    {
+      "rangeLabel": ">+20%",
+      "holderPct": 0,
+      "avgHoldDays": 0,
+      "avgTradeFreq": 1
+    }
+  ],
+  "available": {
+    "perf": true,
+    "sameIndex": false,
+    "ranks": false,
+    "scale": false,
+    "investor": false,
+    "holdings": false
+  },
+  "meta": {
+    "anchor": "2026-11-13",
+    "coverageKnown": true,
+    "source": "house"
+  },
+  "coverage": {
+    "channel": "渠道采集数据",
+    "batches": 0,
+    "latest": "2026-10-23",
+    "example": false,
+    "note": "持仓为观察日快照，操作来自达人交易记录"
+  }
+}

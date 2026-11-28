@@ -1,0 +1,361 @@
+{
+  "code": "000369",
+  "name": "广发全球医疗保健指数人民币(QDII)A",
+  "anchorDate": "2026-11-13",
+  "span": 30,
+  "series": [
+    {
+      "date": "2026-10-15",
+      "net": 100
+    },
+    {
+      "date": "2026-10-16",
+      "net": 100
+    },
+    {
+      "date": "2026-10-17",
+      "net": 0
+    },
+    {
+      "date": "2026-10-18",
+      "net": 0
+    },
+    {
+      "date": "2026-10-19",
+      "net": 200
+    },
+    {
+      "date": "2026-10-20",
+      "net": 100
+    },
+    {
+      "date": "2026-10-21",
+      "net": 200
+    },
+    {
+      "date": "2026-10-22",
+      "net": -32351
+    },
+    {
+      "date": "2026-10-23",
+      "net": -32101
+    },
+    {
+      "date": "2026-10-24",
+      "net": 0
+    },
+    {
+      "date": "2026-10-25",
+      "net": 0
+    },
+    {
+      "date": "2026-10-26",
+      "net": 200
+    },
+    {
+      "date": "2026-10-27",
+      "net": 100
+    },
+    {
+      "date": "2026-10-28",
+      "net": 200
+    },
+    {
+      "date": "2026-10-29",
+      "net": 200
+    },
+    {
+      "date": "2026-10-30",
+      "net": 100
+    },
+    {
+      "date": "2026-10-31",
+      "net": 0
+    },
+    {
+      "date": "2026-11-01",
+      "net": 0
+    },
+    {
+      "date": "2026-11-02",
+      "net": -16330
+    },
+    {
+      "date": "2026-11-03",
+      "net": 0
+    },
+    {
+      "date": "2026-11-04",
+      "net": 200
+    },
+    {
+      "date": "2026-11-05",
+      "net": 100
+    },
+    {
+      "date": "2026-11-06",
+      "net": 100
+    },
+    {
+      "date": "2026-11-07",
+      "net": 0
+    },
+    {
+      "date": "2026-11-08",
+      "net": 0
+    },
+    {
+      "date": "2026-11-09",
+      "net": 100
+    },
+    {
+      "date": "2026-11-10",
+      "net": 100
+    },
+    {
+      "date": "2026-11-11",
+      "net": 100
+    },
+    {
+      "date": "2026-11-12",
+      "net": 0
+    },
+    {
+      "date": "2026-11-13",
+      "net": 0
+    }
+  ],
+  "recent": [
+    {
+      "id": "000369-o32",
+      "day": "2026-11-11",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o31",
+      "day": "2026-11-10",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o30",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o29",
+      "day": "2026-11-06",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o27",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o24",
+      "day": "2026-11-04",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o25",
+      "day": "2026-11-04",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o21",
+      "day": "2026-11-02",
+      "creatorId": "2119000000000000797",
+      "creatorName": "梁带逛",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 16530,
+      "pending": false
+    },
+    {
+      "id": "000369-o22",
+      "day": "2026-11-02",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o23",
+      "day": "2026-11-02",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o20",
+      "day": "2026-10-30",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o18",
+      "day": "2026-10-29",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o19",
+      "day": "2026-10-29",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o16",
+      "day": "2026-10-28",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o17",
+      "day": "2026-10-28",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o15",
+      "day": "2026-10-27",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o13",
+      "day": "2026-10-26",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o14",
+      "day": "2026-10-26",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "000369-o11",
+      "day": "2026-10-23",
+      "creatorId": "2119000000000000797",
+      "creatorName": "梁带逛",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 32201,
+      "pending": false
+    },
+    {
+      "id": "000369-o12",
+      "day": "2026-10-23",
+      "creatorId": "2119000000000000183",
+      "creatorName": "债基追风者",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    }
+  ],
+  "pending": 4,
+  "holdings": [],
+  "coverage": {
+    "channel": "渠道采集数据",
+    "batches": 0,
+    "latest": "2026-11-13",
+    "example": false,
+    "note": "持仓为观察日快照，操作来自达人交易记录"
+  },
+  "channelChanges": [],
+  "posts": []
+}

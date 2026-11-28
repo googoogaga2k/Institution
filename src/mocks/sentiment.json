@@ -1,0 +1,7 @@
+{
+  "scope": "company",
+  "connected": false,
+  "subjects": [],
+  "events": [],
+  "note": "当前只按关键词抓公开笔记，未按主体归档，也无情绪判定；接口先按此结构占位"
+}

@@ -1,0 +1,670 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/* 西文使用随站点发布的 Inter。中文按客户端已有的简体中文字库回退。 */
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter-latin-wght-normal.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Canvas 不继承宿主的 OpenType 选项，数字字族在同一份字体文件上启用等宽数字。 */
+@font-face {
+  font-family: 'Inter Figures';
+  src: url('/fonts/inter-latin-wght-normal.woff2') format('woff2-variations');
+  font-style: normal;
+  font-weight: 100 900;
+  font-feature-settings: 'lnum' 1, 'tnum' 1;
+  font-display: swap;
+}
+
+/* 大桌面扩大工作区与字号，密集表格仍由组件管理列宽与行虚拟化。 */
+:root {
+  --app-max: 100rem;
+  --app-gutter: clamp(1rem, 2vw, 2.5rem);
+  --app-bar: 3.75rem;
+  --rail: clamp(16rem, 19vw, 25rem);
+}
+
+@media (max-width: 639px) {
+  :root {
+    --app-gutter: 0.75rem;
+    --app-bar: 3.25rem;
+    --text-kpi: 1.25rem;
+    --text-kpi--line-height: 1.35;
+  }
+}
+
+/* iOS Safari 防自动放大：放入 @layer base，使组件显式传入的 Tailwind text-* 工具类仍可正常按层序覆盖 */
+@layer base {
+  @media (max-width: 639px) and (pointer: coarse) {
+    input,
+    select,
+    textarea {
+      font-size: max(16px, 1em);
+    }
+  }
+}
+
+@media (min-width: 140rem) {
+  html { font-size: 112.5%; }
+}
+
+@media (min-width: 200rem) {
+  html { font-size: 137.5%; }
+}
+
+/* 商业数据工作台主题令牌（TweakCN 极简冷灰画布 + 纯白单层卡片 + oklab 语义色） */
+:root {
+  color-scheme: light;
+  --background: oklch(0.982 0.002 255);
+  --foreground: oklch(0.1371 0.0360 258.5258);
+  --card: oklch(1.0000 0 0);
+  --card-foreground: oklch(0.1371 0.0360 258.5258);
+  --popover: oklch(1.0000 0 0);
+  --popover-foreground: oklch(0.1371 0.0360 258.5258);
+  --primary: oklch(0.5460 0.2153 262.8719);
+  --primary-foreground: oklch(1.0000 0 0);
+  --secondary: oklch(0.24 0.035 268);
+  --secondary-foreground: oklch(1.0000 0 0);
+  --muted: oklch(0.9684 0.0068 247.8951);
+  --muted-foreground: oklch(0.5547 0.0407 257.4404);
+  --accent: oklch(0.955 0.012 264);
+  --accent-foreground: oklch(0.51 0.21 264.3664);
+  --destructive: oklch(0.62 0.21 28);
+  --destructive-foreground: oklch(1.0000 0 0);
+  --border: oklch(0.9290 0.0126 255.5317);
+  --input: oklch(0.89 0.01 255);
+  --ring: oklch(0.5460 0.2153 262.8719);
+  --chart-1: oklch(0.5460 0.2153 262.8719);
+  --chart-2: oklch(0.7677 0.1312 194.1427);
+  --chart-3: oklch(0.9649 0.1962 111.4216);
+  --chart-4: oklch(0.8439 0.1679 169.5646);
+  --chart-5: oklch(0.6411 0.2446 28.5713);
+  --sidebar: oklch(0.988 0.0015 260);
+  --sidebar-foreground: oklch(0.1994 0.0470 270.6494);
+  --sidebar-primary: oklch(0.5729 0.2337 264.3664);
+  --sidebar-primary-foreground: oklch(1.0000 0 0);
+  --sidebar-accent: oklch(0.955 0.014 264);
+  --sidebar-accent-foreground: oklch(0.51 0.21 264.3664);
+  --sidebar-border: oklch(0.91 0.005 260);
+  --sidebar-ring: oklch(0.5784 0.2303 263.8862);
+
+  /* 三阶文字对比度 */
+  --ink-secondary: color-mix(in oklab, var(--foreground) 72%, transparent);
+  --ink-tertiary: color-mix(in oklab, var(--foreground) 56%, transparent);
+
+  /* 使用 in oklab 对中性表面微混，避开 Chromium 低彩度泛红 Bug */
+  --surface-subtle: color-mix(in oklab, var(--foreground) 3%, var(--card));
+  --surface-hover: color-mix(in oklab, var(--foreground) 5%, var(--card));
+
+  /* 金融涨跌与待确认语义 */
+  --positive: color-mix(in oklab, var(--chart-5) 84%, var(--foreground));
+  --negative: color-mix(in oklab, var(--chart-4) 56%, var(--foreground));
+  --pending: color-mix(in oklab, var(--chart-3) 20%, var(--card));
+  --pending-foreground: color-mix(in oklab, var(--destructive) 58%, var(--foreground));
+
+  /* 舆情情绪语义：与金融涨跌相反，正面为绿、负面为红 */
+  --sentiment-positive: #0EA372;
+  --sentiment-positive-ink: #0A7B58;
+  --sentiment-neutral: #B8C5D7;
+  --sentiment-negative: #DF3B3B;
+  --sentiment-negative-ink: #C22A2A;
+
+  /* 工作区与广场统一表面令牌（原由 astryx-theme 注入，现由根令牌统一提供） */
+  --desk-canvas: var(--background);
+  --desk-surface: var(--card);
+  --desk-ink: var(--foreground);
+  --desk-subtle: color-mix(in oklab, var(--foreground) 68%, var(--background));
+  --plaza-canvas: var(--background);
+  --plaza-panel: var(--card);
+  --plaza-subtle: color-mix(in oklab, var(--foreground) 68%, var(--card));
+  --trend-area-line: var(--chart-1);
+
+  --radius: 0.5rem;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: oklch(0 0 0);
+  --foreground: oklch(1.0000 0 0);
+  --card: oklch(0.1684 0 0);
+  --card-foreground: oklch(0.8853 0 0);
+  --popover: oklch(0 0 0);
+  --popover-foreground: oklch(1.0000 0 0);
+  --primary: oklch(0.5683 0.2366 264.2478);
+  --primary-foreground: oklch(1.0000 0 0);
+  --secondary: oklch(1.0000 0 0);
+  --secondary-foreground: oklch(0.1994 0.0470 270.6494);
+  --muted: oklch(0.2090 0 0);
+  --muted-foreground: oklch(0.5953 0.0215 276.1101);
+  --accent: oklch(0.1880 0.0868 261.9799);
+  --accent-foreground: oklch(0.5683 0.2366 264.2478);
+  --destructive: oklch(0.7058 0.1918 39.5760);
+  --destructive-foreground: oklch(1.0000 0 0);
+  --border: oklch(0.2746 0.0130 279.0717);
+  --input: oklch(0.2697 0.0888 269.7716);
+  --ring: oklch(0.5784 0.2303 263.8862);
+  --chart-1: oklch(0.5729 0.2337 264.3664);
+  --chart-2: oklch(0.7677 0.1312 194.1427);
+  --chart-3: oklch(0.9649 0.1962 111.4216);
+  --chart-4: oklch(0.8439 0.1679 169.5646);
+  --chart-5: oklch(0.6411 0.2446 28.5713);
+  --sidebar: oklch(0.1684 0 0);
+  --sidebar-foreground: oklch(0.8853 0 0);
+  --sidebar-primary: oklch(0.5784 0.2303 263.8862);
+  --sidebar-primary-foreground: oklch(1.0000 0 0);
+  --sidebar-accent: oklch(0.1880 0.0868 261.9799);
+  --sidebar-accent-foreground: oklch(0.5683 0.2366 264.2478);
+  --sidebar-border: oklch(0.3706 0.0642 269.1117);
+  --sidebar-ring: oklch(0.5784 0.2303 263.8862);
+
+  --ink-secondary: color-mix(in oklab, var(--foreground) 72%, transparent);
+  --ink-tertiary: color-mix(in oklab, var(--foreground) 52%, transparent);
+  --surface-subtle: color-mix(in oklab, var(--foreground) 4%, var(--card));
+  --surface-hover: color-mix(in oklab, var(--foreground) 6%, var(--card));
+
+  --positive: color-mix(in oklab, var(--chart-5) 88%, var(--foreground));
+  --negative: var(--chart-4);
+  --pending: color-mix(in oklab, var(--chart-3) 18%, var(--card));
+  --pending-foreground: color-mix(in oklab, var(--chart-3) 82%, var(--foreground));
+
+  --desk-canvas: var(--background);
+  --desk-surface: var(--card);
+}
+
+@theme static {
+  --font-sans: Inter, "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", system-ui, sans-serif;
+  --font-figure: "Inter Figures", var(--font-sans);
+  --font-mono: Menlo, ui-monospace, SFMono-Regular, Consolas, monospace;
+  /* 使用无单位 line-height，保障用户缩放字号时按比例继承（WCAG 1.4.12） */
+  --text-xs--line-height: 1.5;
+  --text-sm--line-height: 1.5714;
+  --text-lg--line-height: 1.4444;
+  --text-kpi: 1.5rem;
+  --text-kpi--line-height: 1.28;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-ink-tertiary: var(--ink-tertiary);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--surface-subtle);
+  --color-muted-foreground: var(--ink-secondary);
+  --color-accent: var(--surface-hover);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-positive: var(--positive);
+  --color-negative: var(--negative);
+  --color-pending: var(--pending);
+  --color-pending-foreground: var(--pending-foreground);
+  --color-sentiment-positive: var(--sentiment-positive);
+  --color-sentiment-positive-ink: var(--sentiment-positive-ink);
+  --color-sentiment-neutral: var(--sentiment-neutral);
+  --color-sentiment-negative: var(--sentiment-negative);
+  --color-sentiment-negative-ink: var(--sentiment-negative-ink);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* 飞瓜式锋利小圆角（6px–8px），rem 基准响应系统字号缩放 */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.5rem;
+
+  /* 商业数据工作台层次阴影：静态卡片轻抬升 + 浮层/弹窗清晰景深 */
+  --shadow-2xs: 0 1px 1px 0 rgb(15 23 42 / 0.03);
+  --shadow-xs: 0 1px 2px 0 rgb(15 23 42 / 0.04);
+  --shadow-sm: 0 1px 3px 0 rgb(15 23 42 / 0.06), 0 1px 2px -1px rgb(15 23 42 / 0.04);
+  --shadow: 0 2px 6px -1px rgb(15 23 42 / 0.06), 0 1px 3px -1px rgb(15 23 42 / 0.04);
+  --shadow-md: 0 4px 12px -2px rgb(15 23 42 / 0.08), 0 2px 4px -2px rgb(15 23 42 / 0.04);
+  --shadow-lg: 0 10px 24px -4px rgb(15 23 42 / 0.10), 0 4px 8px -4px rgb(15 23 42 / 0.05);
+  --shadow-xl: 0 20px 36px -6px rgb(15 23 42 / 0.12), 0 8px 14px -6px rgb(15 23 42 / 0.06);
+  --shadow-2xl: 0 28px 50px -10px rgb(15 23 42 / 0.18);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    line-height: var(--text-sm--line-height);
+    letter-spacing: var(--tracking-normal);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  /* 标题与表头平衡断行，段落优雅断行，绝不在 * 上全局开启（Typography 规范） */
+  h1, h2, h3, th {
+    text-wrap: balance;
+  }
+  p, blockquote {
+    text-wrap: pretty;
+  }
+  h1 {
+    font-size: var(--text-2xl);
+    line-height: 1.3333;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+  h2 {
+    font-size: var(--text-base);
+    line-height: 1.5;
+    font-weight: 600;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* 金额、比例、日期和编号使用等宽数字。正文沿用 Inter 的比例字宽。 */
+@utility figure {
+  font-family: var(--font-figure);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+@utility tabular {
+  font-family: var(--font-figure);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* 右栏吸附：随滚动停在顶栏下方。
+   只在单列拆成两列的宽度（≥1280）才吸附；窄窗口下右栏是表格之后的一段，不应悬停。*/
+@utility rail {
+  align-self: start;
+  @media (min-width: 1280px) {
+    position: sticky;
+    top: calc(var(--app-bar) + 24px);
+  }
+}
+
+/* 宽表横向滚动：首列（基金/达人名）吸附，滚到右边时还能认出这行是谁。
+   表头行同时吸附，长列表滚到一半不至于忘记列的含义。*/
+@utility sticky-first {
+  & > thead > tr > th:first-child,
+  & > tbody > tr > td:first-child,
+  & > tfoot > tr > td:first-child {
+    position: sticky;
+    inset-inline-start: 0;
+    z-index: 2;
+    background: var(--card);
+  }
+  & > thead > tr > th:first-child {
+    z-index: 3;
+    background: var(--surface-subtle);
+  }
+  & > tfoot > tr > td:first-child {
+    background: var(--surface-subtle);
+  }
+  & > tbody > tr:hover > td:first-child {
+    background: var(--surface-hover);
+  }
+}
+
+/* 见上方 sticky-first 的说明：阴影规则依赖 data-overflow 标记，所以写成普通 CSS */
+.table-scroll[data-overflow='1'] table.sticky-first > thead > tr > th:first-child::after,
+.table-scroll[data-overflow='1'] table.sticky-first > tbody > tr > td:first-child::after {
+  content: '';
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  inline-size: 8px;
+  translate: 100% 0;
+  pointer-events: none;
+  background: linear-gradient(to right, color-mix(in oklab, var(--foreground) 6%, transparent), transparent);
+}
+
+.zebra-rows > tbody > tr:nth-child(odd) > td,
+.zebra-rows > tbody > tr:nth-child(odd) > td:first-child {
+  background: var(--surface-subtle);
+}
+.zebra-rows > tbody > tr:hover > td,
+.zebra-rows > tbody > tr:hover > td:first-child {
+  background: var(--surface-hover);
+}
+
+/* 减少动态偏好：禁用持续动画、平滑滚动与视图过渡，保留无害的颜色/边框反馈 */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  [data-slot='skeleton'] {
+    animation: none;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
+@utility table-scroll {
+  overflow: auto;
+  max-height: 62vh;
+  overscroll-behavior: contain;
+
+  /* 飞瓜式纯净浅冷灰表头（严禁主色染底）+ 激活排序列唯一主色高亮 */
+  & :where(table) > thead > tr > th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+    background: var(--surface-subtle);
+  }
+  & table.sticky-first > thead > tr > th:first-child {
+    z-index: 4;
+  }
+  & :where(table) > tfoot > tr > td {
+    position: sticky;
+    inset-block-end: 0;
+    z-index: 2;
+    background: var(--surface-subtle);
+  }
+}
+
+/* 表格滚动条：优先使用标准 scrollbar-width / scrollbar-color（Chrome/Edge 121+、Firefox、Safari 26.2+）；
+   旧版 WebKit/Safari 通过 @supports not (scrollbar-color: auto) 回退到 ::-webkit-scrollbar，
+   并在回退块中重置 scrollbar-width: auto，避免仅支持 scrollbar-width 的浏览器屏蔽自定义样式。 */
+.table-scroll {
+  --scrollbar-thumb: color-mix(in oklab, var(--border) 60%, var(--foreground));
+  --scrollbar-thumb-hover: color-mix(in oklab, var(--border) 35%, var(--foreground));
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) transparent;
+  scrollbar-gutter: stable;
+}
+
+@supports not (scrollbar-color: auto) {
+  .table-scroll {
+    scrollbar-width: auto;
+  }
+  .table-scroll::-webkit-scrollbar {
+    width: 9px;
+    height: 9px;
+  }
+  .table-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .table-scroll::-webkit-scrollbar-thumb {
+    border-radius: 9999px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+    background-color: var(--scrollbar-thumb);
+  }
+  .table-scroll::-webkit-scrollbar-thumb:hover {
+    background-color: var(--scrollbar-thumb-hover);
+  }
+  .table-scroll::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+}
+
+/* 列表页撑满视口：面板是这一页唯一的主体时，表头不动、滚动区跟着 flex 长到面板底边，
+   页面下方不再留一块空白。62vh 的封顶只留给「页面里还有别的区块」的次级表。
+   min-height 交给面板本身兜底：窗口矮到放不下时，滚动区先被压缩，
+   压到面板下限后整页退回正常文档流滚动，而不是把表格挤成一条缝。 */
+.fill-body > .table-scroll,
+.fill-body > [data-slot='table-container'],
+.fill-body > [data-panel-scroll] {
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: none;
+  overflow: auto;
+}
+
+/* 筛选工具栏与数据行共用一个表面，选中和悬停状态单独着色。 */
+.filterable-panel .table-scroll table > thead > tr > th {
+  background: var(--desk-surface);
+  color: var(--foreground);
+  font-weight: 600;
+}
+.filterable-panel .table-scroll table > tbody > tr:hover > td {
+  background: var(--muted);
+}
+
+@media print {
+  body:has([data-order-print]) :is(#root, .h-dvh, .overflow-hidden, #desk-content, #desk-content > div) {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  [data-order-print] { display: block; }
+  [data-order-print] section { break-inside: avoid; }
+  [data-order-print] button { display: none; }
+}
+
+/* 机构运营页：严格使用 in oklab 中性微混表面与唯一排序列 --primary 高亮（严禁主色染表头/行底） */
+[data-collection] {
+  transition: border-color 160ms ease;
+}
+[data-collection]:hover {
+  border-color: color-mix(in oklab, var(--foreground) 18%, var(--border));
+}
+[data-collection] > header {
+  background: var(--card);
+}
+
+#desk-content[data-operations] .table-scroll thead th {
+  background: var(--surface-subtle);
+  color: var(--ink-secondary);
+}
+#desk-content[data-operations] .table-scroll tbody tr:hover > td {
+  background: var(--surface-hover);
+}
+
+/* 飞瓜式当前排序列高亮：仅对显式挂载 aria-sort="ascending" / "descending" 的列头使用 --primary */
+:where(th, [role='columnheader']):is([aria-sort='ascending'], [aria-sort='descending']),
+:where(th, [role='columnheader']):is([aria-sort='ascending'], [aria-sort='descending']) button {
+  color: var(--primary) !important;
+  font-weight: 600;
+}
+
+#desk-content {
+  background: var(--plaza-canvas, var(--desk-canvas));
+}
+
+/* 横向可滚动 Tab / 胶囊条边缘渐隐提示（Scroll-Driven Mask，注册 @property 以实现平滑插值） */
+@property --fade-start {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --fade-end {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+@keyframes reveal-fade-start {
+  to {
+    --fade-start: var(--fade-size);
+  }
+}
+
+@keyframes hide-fade-end {
+  from {
+    --fade-end: var(--fade-size);
+  }
+}
+
+@utility scroll-fade-x {
+  overflow-x: auto;
+  scrollbar-width: none;
+  --fade-size: 2.25rem;
+  --fade-dir: right;
+  --fade-start-pos: 0;
+  --fade-end-pos: 100%;
+  scroll-padding-inline: var(--fade-size);
+  mask:
+    linear-gradient(black, black) no-clip subtract,
+    linear-gradient(to var(--fade-dir), black, transparent) var(--fade-start-pos) 0 / var(--fade-start) 100% no-repeat no-clip,
+    linear-gradient(to var(--fade-dir), transparent, black) var(--fade-end-pos) 0 / var(--fade-end) 100% no-repeat no-clip;
+  animation: reveal-fade-start linear both, hide-fade-end linear both;
+  animation-timeline: scroll(self inline);
+  animation-range: 0 var(--fade-size), calc(100% - var(--fade-size)) 100%;
+
+  &:dir(rtl) {
+    --fade-dir: left;
+    --fade-start-pos: 100%;
+    --fade-end-pos: 0;
+  }
+}
+
+/* 吸顶章节锚点栏：基于 container-type: scroll-state 的渐进增强状态阴影 */
+.sticky-section-container {
+  position: sticky;
+  inset-block-start: var(--app-bar);
+  container-type: scroll-state;
+  container-name: section-anchor-bar;
+  z-index: 20;
+}
+
+.sticky-section-surface {
+  background: color-mix(in oklab, var(--card) 94%, transparent);
+  backdrop-filter: blur(8px);
+  border-block-end: 1px solid var(--border);
+  transition: background-color 160ms ease, box-shadow 160ms ease;
+}
+
+@container section-anchor-bar scroll-state(stuck: top) {
+  .sticky-section-surface {
+    background: var(--popover);
+    box-shadow: 0 2px 8px color-mix(in oklab, var(--foreground) 8%, transparent);
+  }
+}
+
+/* 仅浮层（Popover / 弹窗 / 右下悬浮球）允许使用柔和阴影，静态卡片一律 0 阴影 */
+@utility shadow-float {
+  box-shadow: 0 10px 28px color-mix(in oklab, var(--foreground) 12%, transparent), 0 2px 6px color-mix(in oklab, var(--foreground) 6%, transparent);
+}
+
+/* 面板内置单行 Tab：通过伪元素 border-block-end 表达选中态，兼容强制高对比模式且不引发字重抖动 */
+.panel-inline-tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-block-size: 2.25rem;
+  padding-inline: 0.25rem;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--ink-secondary);
+  transition: color 150ms ease;
+}
+.panel-inline-tab:hover {
+  color: var(--foreground);
+}
+.panel-inline-tab[aria-selected='true'],
+.panel-inline-tab[aria-current='location'] {
+  color: var(--primary);
+}
+.panel-inline-tab[aria-selected='true']::after,
+.panel-inline-tab[aria-current='location']::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 2px solid var(--primary);
+}
+
+/* 强制高对比度模式（Forced Colors Mode）回退：不依赖被系统剥离的阴影或背景色表达边界与选中态 */
+@media (forced-colors: active) {
+  .panel-title-art::before {
+    background: Highlight;
+    forced-color-adjust: none;
+  }
+  .panel-inline-tab[aria-selected='true']::after,
+  .panel-inline-tab[aria-current='location']::after {
+    border-block-end-color: Highlight;
+  }
+  dialog[open],
+  [popover]:popover-open {
+    border: 1px solid CanvasText;
+  }
+}
+
+/* 业务数据表统一行高和数字宽度。图表引擎内部的布局表没有表头。 */
+@layer components {
+  :where(table:has(> thead), [role="table"], [role="grid"]:has([role="columnheader"])) {
+    font-family: var(--font-figure);
+    font-variant-numeric: lining-nums tabular-nums;
+
+    & :where(th, [role="columnheader"]) {
+      font-size: var(--text-xs);
+      line-height: var(--text-xs--line-height);
+    }
+
+    & :where(td, [role="cell"], [role="gridcell"]) {
+      font-size: var(--text-sm);
+      line-height: var(--text-sm--line-height);
+    }
+  }
+}
+
+/* 卡片跨列对齐：先写显式行轨回退，支持 subgrid 的现代浏览器自动继承父网格行轨 */
+@utility subgrid-rows-card {
+  grid-template-rows: auto 1fr auto auto;
+  grid-template-rows: subgrid;
+}
+
+/* 克制高对比面板标题（飞瓜式 3px 左侧主色竖条锚点 + 15px 粗体；通用标题保持 color: inherit 铁律 5） */
+.panel-title-art,
+.card-title-art {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.card-title-art {
+  font-size: var(--text-xs);
+  line-height: var(--text-xs--line-height);
+  font-weight: 500;
+  color: inherit;
+}
+.panel-title-art {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  font-weight: 700;
+  color: var(--foreground);
+}
+.panel-title-art::before {
+  content: '';
+  inline-size: 3px;
+  block-size: 0.95em;
+  border-radius: 2px;
+  background: var(--primary);
+  flex: none;
+}

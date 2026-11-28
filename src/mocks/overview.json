@@ -1,0 +1,859 @@
+{
+  "anchorDate": "2026-11-13",
+  "compareDate": "2026-11-12",
+  "span": 30,
+  "totals": {
+    "buy": 0,
+    "sell": 0,
+    "net": 504920
+  },
+  "holders": 77,
+  "funds": [
+    {
+      "code": "008987",
+      "name": "广发上海金ETF联接C",
+      "theme": "黄金",
+      "isUs": true,
+      "today": {
+        "buyPeople": 0,
+        "buyAmount": 0,
+        "sellPeople": 0,
+        "sellAmount": 0
+      },
+      "yesterday": {
+        "buyPeople": 2,
+        "buyAmount": 200
+      },
+      "holders": 77
+    },
+    {
+      "code": "020640",
+      "name": "广发半导体设备ETF联接C",
+      "theme": "半导体",
+      "isUs": true,
+      "today": {
+        "buyPeople": 0,
+        "buyAmount": 0,
+        "sellPeople": 0,
+        "sellAmount": 0
+      },
+      "yesterday": {
+        "buyPeople": 0,
+        "buyAmount": 0
+      },
+      "holders": null
+    },
+    {
+      "code": "021277",
+      "name": "广发全球精选股票(QDII)人民币C",
+      "theme": "海外科技",
+      "isUs": true,
+      "today": {
+        "buyPeople": 0,
+        "buyAmount": 0,
+        "sellPeople": 0,
+        "sellAmount": 0
+      },
+      "yesterday": {
+        "buyPeople": 0,
+        "buyAmount": 0
+      },
+      "holders": null
+    },
+    {
+      "code": "000369",
+      "name": "广发全球医疗保健指数人民币(QDII)A",
+      "theme": "医药",
+      "isUs": true,
+      "today": {
+        "buyPeople": 0,
+        "buyAmount": 0,
+        "sellPeople": 0,
+        "sellAmount": 0
+      },
+      "yesterday": {
+        "buyPeople": 0,
+        "buyAmount": 0
+      },
+      "holders": null
+    },
+    {
+      "code": "021151",
+      "name": "广发景秀纯债C",
+      "theme": "纯债",
+      "isUs": true,
+      "today": {
+        "buyPeople": 0,
+        "buyAmount": 0,
+        "sellPeople": 0,
+        "sellAmount": 0
+      },
+      "yesterday": {
+        "buyPeople": 0,
+        "buyAmount": 0
+      },
+      "holders": null
+    }
+  ],
+  "dailyFlow": [
+    {
+      "date": "2026-10-15",
+      "net": 10400
+    },
+    {
+      "date": "2026-10-16",
+      "net": 19900
+    },
+    {
+      "date": "2026-10-17",
+      "net": 0
+    },
+    {
+      "date": "2026-10-18",
+      "net": 0
+    },
+    {
+      "date": "2026-10-19",
+      "net": 82526
+    },
+    {
+      "date": "2026-10-20",
+      "net": 237313
+    },
+    {
+      "date": "2026-10-21",
+      "net": 98150
+    },
+    {
+      "date": "2026-10-22",
+      "net": -28763
+    },
+    {
+      "date": "2026-10-23",
+      "net": -6173
+    },
+    {
+      "date": "2026-10-24",
+      "net": 0
+    },
+    {
+      "date": "2026-10-25",
+      "net": 0
+    },
+    {
+      "date": "2026-10-26",
+      "net": -3079
+    },
+    {
+      "date": "2026-10-27",
+      "net": -29039
+    },
+    {
+      "date": "2026-10-28",
+      "net": -270309
+    },
+    {
+      "date": "2026-10-29",
+      "net": -13532
+    },
+    {
+      "date": "2026-10-30",
+      "net": 92689
+    },
+    {
+      "date": "2026-10-31",
+      "net": 0
+    },
+    {
+      "date": "2026-11-01",
+      "net": 0
+    },
+    {
+      "date": "2026-11-02",
+      "net": -22088
+    },
+    {
+      "date": "2026-11-03",
+      "net": 220473
+    },
+    {
+      "date": "2026-11-04",
+      "net": -6105
+    },
+    {
+      "date": "2026-11-05",
+      "net": -47134
+    },
+    {
+      "date": "2026-11-06",
+      "net": 56788
+    },
+    {
+      "date": "2026-11-07",
+      "net": 0
+    },
+    {
+      "date": "2026-11-08",
+      "net": 0
+    },
+    {
+      "date": "2026-11-09",
+      "net": 102103
+    },
+    {
+      "date": "2026-11-10",
+      "net": 6300
+    },
+    {
+      "date": "2026-11-11",
+      "net": 4300
+    },
+    {
+      "date": "2026-11-12",
+      "net": 200
+    },
+    {
+      "date": "2026-11-13",
+      "net": 0
+    }
+  ],
+  "channelChanges": [
+    {
+      "key": "蚂蚁财富|减仓榜|off|022311",
+      "kind": "off",
+      "channel": "蚂蚁财富",
+      "board": "减仓榜",
+      "slot": null,
+      "slotId": null,
+      "code": "022311",
+      "name": "广发中证 A500 指数A",
+      "isUs": true,
+      "rank": null,
+      "prevRank": 10,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "京东金融-0|shelf-on|021277",
+      "kind": "shelf-on",
+      "channel": "京东金融",
+      "board": null,
+      "slot": "首页焦点图",
+      "slotId": "京东金融-0",
+      "code": "021277",
+      "name": "广发全球精选股票(QDII)人民币C",
+      "isUs": true,
+      "rank": 1,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "京东金融-3|shelf-on|022311",
+      "kind": "shelf-on",
+      "channel": "京东金融",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "京东金融-3",
+      "code": "022311",
+      "name": "广发中证 A500 指数A",
+      "isUs": true,
+      "rank": 2,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "天天基金-3|shelf-on|021151",
+      "kind": "shelf-on",
+      "channel": "天天基金",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "天天基金-3",
+      "code": "021151",
+      "name": "广发景秀纯债C",
+      "isUs": true,
+      "rank": 2,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "京东金融-1|shelf-off|022311",
+      "kind": "shelf-off",
+      "channel": "京东金融",
+      "board": null,
+      "slot": "理财频道首屏",
+      "slotId": "京东金融-1",
+      "code": "022311",
+      "name": "广发中证 A500 指数A",
+      "isUs": true,
+      "rank": null,
+      "prevRank": 2,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "蚂蚁财富-3|shelf-off|021277",
+      "kind": "shelf-off",
+      "channel": "蚂蚁财富",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "蚂蚁财富-3",
+      "code": "021277",
+      "name": "广发全球精选股票(QDII)人民币C",
+      "isUs": true,
+      "rank": null,
+      "prevRank": 2,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "天天基金|加仓榜|on|161725",
+      "kind": "on",
+      "channel": "天天基金",
+      "board": "加仓榜",
+      "slot": null,
+      "slotId": null,
+      "code": "161725",
+      "name": "招商中证白酒指数A",
+      "isUs": false,
+      "rank": 9,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "招商银行|加仓榜|on|161725",
+      "kind": "on",
+      "channel": "招商银行",
+      "board": "加仓榜",
+      "slot": null,
+      "slotId": null,
+      "code": "161725",
+      "name": "招商中证白酒指数A",
+      "isUs": false,
+      "rank": 9,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "京东金融|减仓榜|on|161725",
+      "kind": "on",
+      "channel": "京东金融",
+      "board": "减仓榜",
+      "slot": null,
+      "slotId": null,
+      "code": "161725",
+      "name": "招商中证白酒指数A",
+      "isUs": false,
+      "rank": 10,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "蚂蚁财富|热搜榜|on|020123",
+      "kind": "on",
+      "channel": "蚂蚁财富",
+      "board": "热搜榜",
+      "slot": null,
+      "slotId": null,
+      "code": "020123",
+      "name": "天弘港股通高股息A",
+      "isUs": false,
+      "rank": 10,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "蚂蚁财富|减仓榜|on|017811",
+      "kind": "on",
+      "channel": "蚂蚁财富",
+      "board": "减仓榜",
+      "slot": null,
+      "slotId": null,
+      "code": "017811",
+      "name": "东方人工智能主题混合C",
+      "isUs": false,
+      "rank": 10,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "腾讯理财通|持有榜|on|020123",
+      "kind": "on",
+      "channel": "腾讯理财通",
+      "board": "持有榜",
+      "slot": null,
+      "slotId": null,
+      "code": "020123",
+      "name": "天弘港股通高股息A",
+      "isUs": false,
+      "rank": 10,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "京东金融|减仓榜|off|013402",
+      "kind": "off",
+      "channel": "京东金融",
+      "board": "减仓榜",
+      "slot": null,
+      "slotId": null,
+      "code": "013402",
+      "name": "华夏恒生科技 ETF 联接A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 10,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "蚂蚁财富|热搜榜|off|024729",
+      "kind": "off",
+      "channel": "蚂蚁财富",
+      "board": "热搜榜",
+      "slot": null,
+      "slotId": null,
+      "code": "024729",
+      "name": "兴业先进制造混合发起式A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 10,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "腾讯理财通|持有榜|off|013275",
+      "kind": "off",
+      "channel": "腾讯理财通",
+      "board": "持有榜",
+      "slot": null,
+      "slotId": null,
+      "code": "013275",
+      "name": "富国中证煤炭指数(LOF)C",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 10,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "天天基金|加仓榜|off|012301",
+      "kind": "off",
+      "channel": "天天基金",
+      "board": "加仓榜",
+      "slot": null,
+      "slotId": null,
+      "code": "012301",
+      "name": "南方中证创新药产业 ETF 联接A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 10,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "招商银行|加仓榜|off|013223",
+      "kind": "off",
+      "channel": "招商银行",
+      "board": "加仓榜",
+      "slot": null,
+      "slotId": null,
+      "code": "013223",
+      "name": "工银瑞信中证煤炭指数A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 10,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "京东金融-1|shelf-on|014528",
+      "kind": "shelf-on",
+      "channel": "京东金融",
+      "board": null,
+      "slot": "理财频道首屏",
+      "slotId": "京东金融-1",
+      "code": "014528",
+      "name": "华泰柏瑞中证全指半导体 ETF 联接A",
+      "isUs": false,
+      "rank": 1,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "京东金融-3|shelf-on|000216",
+      "kind": "shelf-on",
+      "channel": "京东金融",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "京东金融-3",
+      "code": "000216",
+      "name": "华安黄金 ETF 联接A",
+      "isUs": false,
+      "rank": 1,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "蚂蚁财富-2|shelf-on|013275",
+      "kind": "shelf-on",
+      "channel": "蚂蚁财富",
+      "board": null,
+      "slot": "基金频道列表第 1 位",
+      "slotId": "蚂蚁财富-2",
+      "code": "013275",
+      "name": "富国中证煤炭指数(LOF)C",
+      "isUs": false,
+      "rank": 1,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "蚂蚁财富-3|shelf-on|020123",
+      "kind": "shelf-on",
+      "channel": "蚂蚁财富",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "蚂蚁财富-3",
+      "code": "020123",
+      "name": "天弘港股通高股息A",
+      "isUs": false,
+      "rank": 1,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "腾讯理财通-3|shelf-on|024729",
+      "kind": "shelf-on",
+      "channel": "腾讯理财通",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "腾讯理财通-3",
+      "code": "024729",
+      "name": "兴业先进制造混合发起式A",
+      "isUs": false,
+      "rank": 1,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "天天基金-2|shelf-on|020123",
+      "kind": "shelf-on",
+      "channel": "天天基金",
+      "board": null,
+      "slot": "基金频道列表第 1 位",
+      "slotId": "天天基金-2",
+      "code": "020123",
+      "name": "天弘港股通高股息A",
+      "isUs": false,
+      "rank": 1,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "天天基金-3|shelf-on|024729",
+      "kind": "shelf-on",
+      "channel": "天天基金",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "天天基金-3",
+      "code": "024729",
+      "name": "兴业先进制造混合发起式A",
+      "isUs": false,
+      "rank": 1,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "京东金融-1|shelf-on|013402",
+      "kind": "shelf-on",
+      "channel": "京东金融",
+      "board": null,
+      "slot": "理财频道首屏",
+      "slotId": "京东金融-1",
+      "code": "013402",
+      "name": "华夏恒生科技 ETF 联接A",
+      "isUs": false,
+      "rank": 2,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "蚂蚁财富-2|shelf-on|022058",
+      "kind": "shelf-on",
+      "channel": "蚂蚁财富",
+      "board": null,
+      "slot": "基金频道列表第 1 位",
+      "slotId": "蚂蚁财富-2",
+      "code": "022058",
+      "name": "易方达中证 A500 ETF 联接A",
+      "isUs": false,
+      "rank": 2,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "蚂蚁财富-3|shelf-on|004812",
+      "kind": "shelf-on",
+      "channel": "蚂蚁财富",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "蚂蚁财富-3",
+      "code": "004812",
+      "name": "中欧先进制造股票A",
+      "isUs": false,
+      "rank": 2,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "腾讯理财通-3|shelf-on|000216",
+      "kind": "shelf-on",
+      "channel": "腾讯理财通",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "腾讯理财通-3",
+      "code": "000216",
+      "name": "华安黄金 ETF 联接A",
+      "isUs": false,
+      "rank": 2,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "招商银行-3|shelf-on|004812",
+      "kind": "shelf-on",
+      "channel": "招商银行",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "招商银行-3",
+      "code": "004812",
+      "name": "中欧先进制造股票A",
+      "isUs": false,
+      "rank": 2,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "京东金融-0|shelf-off|013402",
+      "kind": "shelf-off",
+      "channel": "京东金融",
+      "board": null,
+      "slot": "首页焦点图",
+      "slotId": "京东金融-0",
+      "code": "013402",
+      "name": "华夏恒生科技 ETF 联接A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 1,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "京东金融-1|shelf-off|017811",
+      "kind": "shelf-off",
+      "channel": "京东金融",
+      "board": null,
+      "slot": "理财频道首屏",
+      "slotId": "京东金融-1",
+      "code": "017811",
+      "name": "东方人工智能主题混合C",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 1,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "京东金融-3|shelf-off|013223",
+      "kind": "shelf-off",
+      "channel": "京东金融",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "京东金融-3",
+      "code": "013223",
+      "name": "工银瑞信中证煤炭指数A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 1,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "蚂蚁财富-2|shelf-off|012301",
+      "kind": "shelf-off",
+      "channel": "蚂蚁财富",
+      "board": null,
+      "slot": "基金频道列表第 1 位",
+      "slotId": "蚂蚁财富-2",
+      "code": "012301",
+      "name": "南方中证创新药产业 ETF 联接A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 1,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "蚂蚁财富-3|shelf-off|014528",
+      "kind": "shelf-off",
+      "channel": "蚂蚁财富",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "蚂蚁财富-3",
+      "code": "014528",
+      "name": "华泰柏瑞中证全指半导体 ETF 联接A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 1,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "腾讯理财通-3|shelf-off|013223",
+      "kind": "shelf-off",
+      "channel": "腾讯理财通",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "腾讯理财通-3",
+      "code": "013223",
+      "name": "工银瑞信中证煤炭指数A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 1,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "天天基金-3|shelf-off|012301",
+      "kind": "shelf-off",
+      "channel": "天天基金",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "天天基金-3",
+      "code": "012301",
+      "name": "南方中证创新药产业 ETF 联接A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 1,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "京东金融-3|shelf-off|020123",
+      "kind": "shelf-off",
+      "channel": "京东金融",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "京东金融-3",
+      "code": "020123",
+      "name": "天弘港股通高股息A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 2,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "蚂蚁财富-2|shelf-off|161725",
+      "kind": "shelf-off",
+      "channel": "蚂蚁财富",
+      "board": null,
+      "slot": "基金频道列表第 1 位",
+      "slotId": "蚂蚁财富-2",
+      "code": "161725",
+      "name": "招商中证白酒指数A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 2,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "腾讯理财通-3|shelf-off|161725",
+      "kind": "shelf-off",
+      "channel": "腾讯理财通",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "腾讯理财通-3",
+      "code": "161725",
+      "name": "招商中证白酒指数A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 2,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "天天基金-2|shelf-off|013275",
+      "kind": "shelf-off",
+      "channel": "天天基金",
+      "board": null,
+      "slot": "基金频道列表第 1 位",
+      "slotId": "天天基金-2",
+      "code": "013275",
+      "name": "富国中证煤炭指数(LOF)C",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 2,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "天天基金-3|shelf-off|008281",
+      "kind": "shelf-off",
+      "channel": "天天基金",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "天天基金-3",
+      "code": "008281",
+      "name": "国泰 CES 半导体芯片 ETF 联接A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 2,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "招商银行-3|shelf-off|013223",
+      "kind": "shelf-off",
+      "channel": "招商银行",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "招商银行-3",
+      "code": "013223",
+      "name": "工银瑞信中证煤炭指数A",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 2,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    }
+  ],
+  "pulse": {
+    "creators": 0,
+    "buyCount": 0,
+    "sellCount": 0,
+    "net": 0
+  },
+  "consensus": []
+}

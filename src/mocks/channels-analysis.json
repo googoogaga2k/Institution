@@ -1,0 +1,190 @@
+{
+  "statDate": "2026-11-13",
+  "matrix": [
+    {
+      "channel": "蚂蚁财富",
+      "cells": [
+        {
+          "board": "热搜榜",
+          "total": 10,
+          "our": 3,
+          "bestRank": 1,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "加仓榜",
+          "total": 10,
+          "our": 4,
+          "bestRank": 1,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "减仓榜",
+          "total": 10,
+          "our": 1,
+          "bestRank": 2,
+          "ourNew": 0,
+          "ourDropped": 1
+        },
+        {
+          "board": "持有榜",
+          "total": 10,
+          "our": 2,
+          "bestRank": 1,
+          "ourNew": 0,
+          "ourDropped": 0
+        }
+      ]
+    },
+    {
+      "channel": "天天基金",
+      "cells": [
+        {
+          "board": "热搜榜",
+          "total": 10,
+          "our": 4,
+          "bestRank": 2,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "加仓榜",
+          "total": 10,
+          "our": 3,
+          "bestRank": 1,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "减仓榜",
+          "total": 10,
+          "our": 2,
+          "bestRank": 3,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "持有榜",
+          "total": 10,
+          "our": 3,
+          "bestRank": 3,
+          "ourNew": 0,
+          "ourDropped": 0
+        }
+      ]
+    },
+    {
+      "channel": "腾讯理财通",
+      "cells": [
+        {
+          "board": "热搜榜",
+          "total": 10,
+          "our": 4,
+          "bestRank": 2,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "加仓榜",
+          "total": 10,
+          "our": 2,
+          "bestRank": 2,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "减仓榜",
+          "total": 10,
+          "our": 2,
+          "bestRank": 3,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "持有榜",
+          "total": 10,
+          "our": 3,
+          "bestRank": 2,
+          "ourNew": 0,
+          "ourDropped": 0
+        }
+      ]
+    },
+    {
+      "channel": "京东金融",
+      "cells": [
+        {
+          "board": "热搜榜",
+          "total": 10,
+          "our": 3,
+          "bestRank": 2,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "加仓榜",
+          "total": 10,
+          "our": 2,
+          "bestRank": 7,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "减仓榜",
+          "total": 10,
+          "our": 2,
+          "bestRank": 6,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "持有榜",
+          "total": 10,
+          "our": 3,
+          "bestRank": 7,
+          "ourNew": 0,
+          "ourDropped": 0
+        }
+      ]
+    },
+    {
+      "channel": "招商银行",
+      "cells": [
+        {
+          "board": "热搜榜",
+          "total": 10,
+          "our": 3,
+          "bestRank": 4,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "加仓榜",
+          "total": 10,
+          "our": 3,
+          "bestRank": 3,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "减仓榜",
+          "total": 10,
+          "our": 3,
+          "bestRank": 2,
+          "ourNew": 0,
+          "ourDropped": 0
+        },
+        {
+          "board": "持有榜",
+          "total": 10,
+          "our": 2,
+          "bestRank": 4,
+          "ourNew": 0,
+          "ourDropped": 0
+        }
+      ]
+    }
+  ]
+}

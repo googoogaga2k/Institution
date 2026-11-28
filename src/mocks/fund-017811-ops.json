@@ -1,0 +1,578 @@
+{
+  "code": "017811",
+  "name": "东方人工智能主题混合C",
+  "anchorDate": "2026-11-13",
+  "span": 30,
+  "series": [
+    {
+      "date": "2026-10-15",
+      "net": 216998
+    },
+    {
+      "date": "2026-10-16",
+      "net": 125732
+    },
+    {
+      "date": "2026-10-17",
+      "net": 0
+    },
+    {
+      "date": "2026-10-18",
+      "net": 0
+    },
+    {
+      "date": "2026-10-19",
+      "net": -67078
+    },
+    {
+      "date": "2026-10-20",
+      "net": 223500
+    },
+    {
+      "date": "2026-10-21",
+      "net": 223216
+    },
+    {
+      "date": "2026-10-22",
+      "net": 2929
+    },
+    {
+      "date": "2026-10-23",
+      "net": 204913
+    },
+    {
+      "date": "2026-10-24",
+      "net": 0
+    },
+    {
+      "date": "2026-10-25",
+      "net": 0
+    },
+    {
+      "date": "2026-10-26",
+      "net": 8112
+    },
+    {
+      "date": "2026-10-27",
+      "net": 42018
+    },
+    {
+      "date": "2026-10-28",
+      "net": -8911
+    },
+    {
+      "date": "2026-10-29",
+      "net": 10511
+    },
+    {
+      "date": "2026-10-30",
+      "net": 12102
+    },
+    {
+      "date": "2026-10-31",
+      "net": 0
+    },
+    {
+      "date": "2026-11-01",
+      "net": 0
+    },
+    {
+      "date": "2026-11-02",
+      "net": 4641
+    },
+    {
+      "date": "2026-11-03",
+      "net": -18881
+    },
+    {
+      "date": "2026-11-04",
+      "net": 33044
+    },
+    {
+      "date": "2026-11-05",
+      "net": 48496
+    },
+    {
+      "date": "2026-11-06",
+      "net": 8746
+    },
+    {
+      "date": "2026-11-07",
+      "net": 0
+    },
+    {
+      "date": "2026-11-08",
+      "net": 0
+    },
+    {
+      "date": "2026-11-09",
+      "net": 4710
+    },
+    {
+      "date": "2026-11-10",
+      "net": 0
+    },
+    {
+      "date": "2026-11-11",
+      "net": 1000
+    },
+    {
+      "date": "2026-11-12",
+      "net": -199
+    },
+    {
+      "date": "2026-11-13",
+      "net": 0
+    }
+  ],
+  "recent": [
+    {
+      "id": "017811-o230",
+      "day": "2026-11-12",
+      "creatorId": "2119000000000000206",
+      "creatorName": "养基厂老板",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 1199,
+      "pending": false
+    },
+    {
+      "id": "017811-o231",
+      "day": "2026-11-12",
+      "creatorId": "2119000000000000206",
+      "creatorName": "养基厂老板",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 1000,
+      "pending": false
+    },
+    {
+      "id": "017811-o228",
+      "day": "2026-11-11",
+      "creatorId": "2119000000000000206",
+      "creatorName": "养基厂老板",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 1000,
+      "pending": false
+    },
+    {
+      "id": "017811-o220",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000001344",
+      "creatorName": "波吉理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 10,
+      "pending": false
+    },
+    {
+      "id": "017811-o221",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000000580",
+      "creatorName": "小苹果滴滴哒",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 200,
+      "pending": false
+    },
+    {
+      "id": "017811-o222",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000001142",
+      "creatorName": "诸葛小灵通",
+      "platform": "天天基金",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 1500,
+      "pending": false
+    },
+    {
+      "id": "017811-o223",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000000609",
+      "creatorName": "山哥日记",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "017811-o224",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000000206",
+      "creatorName": "养基厂老板",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 1000,
+      "pending": false
+    },
+    {
+      "id": "017811-o215",
+      "day": "2026-11-06",
+      "creatorId": "2119000000000001344",
+      "creatorName": "波吉理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 10,
+      "pending": false
+    },
+    {
+      "id": "017811-o216",
+      "day": "2026-11-06",
+      "creatorId": "2119000000000000580",
+      "creatorName": "小苹果滴滴哒",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 200,
+      "pending": false
+    },
+    {
+      "id": "017811-o217",
+      "day": "2026-11-06",
+      "creatorId": "2119000000000001142",
+      "creatorName": "诸葛小灵通",
+      "platform": "天天基金",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "017811-o218",
+      "day": "2026-11-06",
+      "creatorId": "2119000000000001148",
+      "creatorName": "豆花店主",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 5000,
+      "pending": false
+    },
+    {
+      "id": "017811-o219",
+      "day": "2026-11-06",
+      "creatorId": "2119000000000000206",
+      "creatorName": "养基厂老板",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 1536,
+      "pending": false
+    },
+    {
+      "id": "017811-o202",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000256",
+      "creatorName": "半仙趋势交易",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 12666,
+      "pending": false
+    },
+    {
+      "id": "017811-o203",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000554",
+      "creatorName": "小母牛泡在酒缸里",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 75000,
+      "pending": false
+    },
+    {
+      "id": "017811-o204",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000881",
+      "creatorName": "炮炮养鸡日记",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 94,
+      "pending": false
+    },
+    {
+      "id": "017811-o205",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000580",
+      "creatorName": "小苹果滴滴哒",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 200,
+      "pending": false
+    },
+    {
+      "id": "017811-o206",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000001142",
+      "creatorName": "诸葛小灵通",
+      "platform": "天天基金",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 4827,
+      "pending": false
+    },
+    {
+      "id": "017811-o207",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000001148",
+      "creatorName": "豆花店主",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 8227,
+      "pending": false
+    },
+    {
+      "id": "017811-o208",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000912",
+      "creatorName": "猫咪有鱼",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 10000,
+      "pending": false
+    }
+  ],
+  "pending": 10,
+  "holdings": [
+    {
+      "creatorId": "2119000000000000437",
+      "creatorName": "好好学习可以天天向上",
+      "platform": "蚂蚁财富",
+      "amount": 322709,
+      "returnRate": -36.56,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000001418",
+      "creatorName": "杰神的千万养基路之科技为王",
+      "platform": "蚂蚁财富",
+      "amount": 297337,
+      "returnRate": -21.7,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000904",
+      "creatorName": "爱理财的韩肿",
+      "platform": "其他平台",
+      "amount": 150662,
+      "returnRate": -18.87,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000172",
+      "creatorName": "你猜不到123",
+      "platform": "蚂蚁财富",
+      "amount": 148512,
+      "returnRate": 0.37,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000210",
+      "creatorName": "养基小当家",
+      "platform": "蚂蚁财富",
+      "amount": 140861,
+      "returnRate": -30.75,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000671",
+      "creatorName": "我是瑶瑶啊",
+      "platform": "蚂蚁财富",
+      "amount": 100961,
+      "returnRate": 1.71,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000599",
+      "creatorName": "小鱼理财策略",
+      "platform": "蚂蚁财富",
+      "amount": 83214,
+      "returnRate": 117.86,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000961",
+      "creatorName": "白导起飞",
+      "platform": "蚂蚁财富",
+      "amount": 6158,
+      "returnRate": -23.02,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000609",
+      "creatorName": "山哥日记",
+      "platform": "蚂蚁财富",
+      "amount": 4122,
+      "returnRate": -8.4,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000592",
+      "creatorName": "小阿柚子呀",
+      "platform": "蚂蚁财富",
+      "amount": 2409,
+      "returnRate": -30.4,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000487",
+      "creatorName": "实战操盘策略",
+      "platform": "蚂蚁财富",
+      "amount": 25,
+      "returnRate": 0.43,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000651",
+      "creatorName": "思奕小宝宝",
+      "platform": "蚂蚁财富",
+      "amount": 22,
+      "returnRate": 121.11,
+      "firstDate": ""
+    }
+  ],
+  "coverage": {
+    "channel": "蚂蚁财富 · 达人实盘",
+    "batches": 13,
+    "latest": "2026-11-11",
+    "example": false,
+    "note": "持仓为观察日快照，操作来自达人交易记录"
+  },
+  "channelChanges": [
+    {
+      "key": "蚂蚁财富|减仓榜|on|017811",
+      "kind": "on",
+      "channel": "蚂蚁财富",
+      "board": "减仓榜",
+      "slot": null,
+      "slotId": null,
+      "code": "017811",
+      "name": "东方人工智能主题混合C",
+      "isUs": false,
+      "rank": 10,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "京东金融-1|shelf-off|017811",
+      "kind": "shelf-off",
+      "channel": "京东金融",
+      "board": null,
+      "slot": "理财频道首屏",
+      "slotId": "京东金融-1",
+      "code": "017811",
+      "name": "东方人工智能主题混合C",
+      "isUs": false,
+      "rank": null,
+      "prevRank": 1,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    }
+  ],
+  "posts": [
+    {
+      "id": "017811-p0",
+      "creatorId": "2119000000000000437",
+      "platform": "蚂蚁财富",
+      "title": "人工智能这一波，我按计划分批上车",
+      "day": "2026-10-23",
+      "reads": 4343,
+      "likes": 348,
+      "comments": 89,
+      "demo": true
+    },
+    {
+      "id": "017811-p1",
+      "creatorId": "2119000000000001418",
+      "platform": "蚂蚁财富",
+      "title": "人工智能回调后，我先看仓位再动手",
+      "day": "2026-11-08",
+      "reads": 10501,
+      "likes": 39,
+      "comments": 72,
+      "demo": true
+    },
+    {
+      "id": "017811-p2",
+      "creatorId": "2119000000000000904",
+      "platform": "其他平台",
+      "title": "人工智能反弹之后，我会继续拿着吗？",
+      "day": "2026-10-25",
+      "reads": 3092,
+      "likes": 299,
+      "comments": 7,
+      "demo": true
+    },
+    {
+      "id": "017811-p3",
+      "creatorId": "2119000000000000172",
+      "platform": "蚂蚁财富",
+      "title": "人工智能高位区，我更看重仓位而不是点位",
+      "day": "2026-10-23",
+      "reads": 4360,
+      "likes": 349,
+      "comments": 16,
+      "demo": true
+    },
+    {
+      "id": "017811-p4",
+      "creatorId": "2119000000000000210",
+      "platform": "蚂蚁财富",
+      "title": "人工智能的坑我在去年踩过一次",
+      "day": "2026-10-19",
+      "reads": 4424,
+      "likes": 269,
+      "comments": 38,
+      "demo": true
+    },
+    {
+      "id": "017811-p5",
+      "creatorId": "2119000000000000671",
+      "platform": "蚂蚁财富",
+      "title": "人工智能：这是我第三次分批建仓",
+      "day": "2026-11-10",
+      "reads": 8955,
+      "likes": 481,
+      "comments": 42,
+      "demo": true
+    },
+    {
+      "id": "017811-p6",
+      "creatorId": "2119000000000000599",
+      "platform": "蚂蚁财富",
+      "title": "人工智能拿到现在，成本已经不是重点",
+      "day": "2026-10-21",
+      "reads": 5033,
+      "likes": 58,
+      "comments": 9,
+      "demo": true
+    },
+    {
+      "id": "017811-p7",
+      "creatorId": "2119000000000000961",
+      "platform": "蚂蚁财富",
+      "title": "人工智能换手前，我把加仓节奏放慢了",
+      "day": "2026-10-20",
+      "reads": 5125,
+      "likes": 464,
+      "comments": 62,
+      "demo": true
+    }
+  ]
+}

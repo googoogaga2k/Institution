@@ -1,0 +1,130 @@
+{
+  "market-video": [
+    {
+      "id": "breadth",
+      "title": "指数涨了，哪些股票在涨？",
+      "format": "收盘解读",
+      "platform": "抖音",
+      "kind": "video"
+    },
+    {
+      "id": "volume",
+      "title": "成交额放大，说明了什么？",
+      "format": "行情拆解",
+      "platform": "视频号",
+      "kind": "video"
+    }
+  ],
+  "holder-notes": [
+    {
+      "id": "drawdown",
+      "title": "回撤，从哪一天算起？",
+      "format": "陪伴长图",
+      "platform": "小红书",
+      "kind": "image"
+    },
+    {
+      "id": "weekly-letter",
+      "title": "给持有人的波动周来信",
+      "format": "社区图文",
+      "platform": "蚂蚁财富社区",
+      "kind": "image"
+    }
+  ],
+  "performance-review": [
+    {
+      "id": "attribution",
+      "title": "拆开一周的收益来源",
+      "format": "复盘长图",
+      "platform": "公众号",
+      "kind": "image"
+    },
+    {
+      "id": "entry",
+      "title": "上涨之后，先问三个问题",
+      "format": "复盘问答",
+      "platform": "雪球",
+      "kind": "image"
+    }
+  ],
+  "product-design": [
+    {
+      "id": "bond-profile",
+      "title": "债券基金 · 产品说明页",
+      "format": "详情页设计稿",
+      "platform": "蚂蚁财富社区",
+      "kind": "image"
+    },
+    {
+      "id": "index-profile",
+      "title": "指数基金 · 跟踪说明页",
+      "format": "详情页设计稿",
+      "platform": "天天基金",
+      "kind": "image"
+    }
+  ],
+  "studio-video": [
+    {
+      "id": "nav-qa",
+      "title": "一分钟答疑 · 净值与份额",
+      "format": "口播脚本样片",
+      "platform": "视频号",
+      "kind": "video"
+    },
+    {
+      "id": "date-qa",
+      "title": "三十秒答疑 · 确认日",
+      "format": "口播脚本样片",
+      "platform": "抖音",
+      "kind": "video"
+    }
+  ],
+  "editorial-notes": [
+    {
+      "id": "reading",
+      "title": "读季报，先翻哪三页？",
+      "format": "图文笔记",
+      "platform": "小红书",
+      "kind": "image"
+    },
+    {
+      "id": "fees",
+      "title": "一张图看懂费用的位置",
+      "format": "图文笔记",
+      "platform": "公众号",
+      "kind": "image"
+    }
+  ],
+  "investor-education": [
+    {
+      "id": "two-prices",
+      "title": "一问一答 · 单位净值",
+      "format": "投教对话图",
+      "platform": "公众号",
+      "kind": "image"
+    },
+    {
+      "id": "basket",
+      "title": "一问一答 · 同类资产",
+      "format": "投教对话图",
+      "platform": "理财通社区",
+      "kind": "image"
+    }
+  ],
+  "launch-materials": [
+    {
+      "id": "launch-poster",
+      "title": "新基见面会 · 预热海报",
+      "format": "预热海报",
+      "platform": "小红书",
+      "kind": "image"
+    },
+    {
+      "id": "launch-film",
+      "title": "产品公开课 · 预告短片",
+      "format": "预告视频",
+      "platform": "抖音",
+      "kind": "video"
+    }
+  ]
+}

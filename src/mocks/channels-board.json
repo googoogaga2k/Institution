@@ -1,0 +1,169 @@
+{
+  "channel": "蚂蚁财富",
+  "board": "热搜榜",
+  "statDate": "2026-11-13",
+  "previousDate": "2026-11-12",
+  "rows": [
+    {
+      "rank": 1,
+      "prevRank": 1,
+      "delta": "flat",
+      "code": "022311",
+      "name": "广发中证 A500 指数A",
+      "owner": "广发基金",
+      "isUs": true
+    },
+    {
+      "rank": 2,
+      "prevRank": 2,
+      "delta": "flat",
+      "code": "007751",
+      "name": "大成中证红利低波指数A",
+      "owner": "大成基金",
+      "isUs": false
+    },
+    {
+      "rank": 3,
+      "prevRank": 3,
+      "delta": "flat",
+      "code": "013275",
+      "name": "富国中证煤炭指数(LOF)C",
+      "owner": "富国基金",
+      "isUs": false
+    },
+    {
+      "rank": 4,
+      "prevRank": 4,
+      "delta": "flat",
+      "code": "000369",
+      "name": "广发全球医疗保健指数人民币(QDII)A",
+      "owner": "广发基金",
+      "isUs": true
+    },
+    {
+      "rank": 5,
+      "prevRank": 5,
+      "delta": "flat",
+      "code": "008281",
+      "name": "国泰 CES 半导体芯片 ETF 联接A",
+      "owner": "国泰基金",
+      "isUs": false
+    },
+    {
+      "rank": 6,
+      "prevRank": 6,
+      "delta": "flat",
+      "code": "000216",
+      "name": "华安黄金 ETF 联接A",
+      "owner": "华安基金",
+      "isUs": false
+    },
+    {
+      "rank": 7,
+      "prevRank": 7,
+      "delta": "flat",
+      "code": "161725",
+      "name": "招商中证白酒指数A",
+      "owner": "招商基金",
+      "isUs": false
+    },
+    {
+      "rank": 8,
+      "prevRank": 8,
+      "delta": "flat",
+      "code": "004812",
+      "name": "中欧先进制造股票A",
+      "owner": "中欧基金",
+      "isUs": false
+    },
+    {
+      "rank": 9,
+      "prevRank": 9,
+      "delta": "flat",
+      "code": "008987",
+      "name": "广发上海金ETF联接C",
+      "owner": "广发基金",
+      "isUs": true
+    },
+    {
+      "rank": 10,
+      "prevRank": null,
+      "delta": "new",
+      "code": "020123",
+      "name": "天弘港股通高股息A",
+      "owner": "天弘基金",
+      "isUs": false
+    }
+  ],
+  "dropped": [
+    {
+      "code": "024729",
+      "name": "兴业先进制造混合发起式A",
+      "owner": "兴业基金",
+      "isUs": false,
+      "prevRank": 10
+    }
+  ],
+  "shelves": [
+    {
+      "id": "蚂蚁财富-0",
+      "slot": "首页焦点图",
+      "title": "黄金专题 · 华安黄金 ETF 联接A",
+      "previousTitle": null,
+      "products": [
+        "000216",
+        "012301"
+      ],
+      "observedDate": "2026-11-13",
+      "landing": null
+    },
+    {
+      "id": "蚂蚁财富-1",
+      "slot": "理财频道首屏",
+      "title": "半导体专题 · 华泰柏瑞中证全指半导体 ETF 联接A",
+      "previousTitle": null,
+      "products": [
+        "014528",
+        "021151"
+      ],
+      "observedDate": "2026-11-13",
+      "landing": null
+    },
+    {
+      "id": "蚂蚁财富-2",
+      "slot": "基金频道列表第 1 位",
+      "title": "股票专题 · 富国中证煤炭指数(LOF)C",
+      "previousTitle": "创新药专题 · 南方中证创新药产业 ETF 联接A",
+      "products": [
+        "013275",
+        "022058"
+      ],
+      "observedDate": "2026-11-13",
+      "landing": null
+    },
+    {
+      "id": "蚂蚁财富-3",
+      "slot": "搜索词直达卡",
+      "title": "高股息专题 · 天弘港股通高股息A",
+      "previousTitle": "半导体专题 · 华泰柏瑞中证全指半导体 ETF 联接A",
+      "products": [
+        "020123",
+        "004812"
+      ],
+      "observedDate": "2026-11-13",
+      "landing": null
+    },
+    {
+      "id": "蚂蚁财富-4",
+      "slot": "加仓榜页尾",
+      "title": "偏股专题 · 兴业先进制造混合发起式A",
+      "previousTitle": null,
+      "products": [
+        "024729",
+        "013402"
+      ],
+      "observedDate": "2026-11-13",
+      "landing": null
+    }
+  ]
+}

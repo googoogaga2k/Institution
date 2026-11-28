@@ -1,0 +1,27 @@
+/* 列表、卡片、堆叠共享同一组持仓节点。 */
+.holding-collection { container-type:inline-size; }
+.collection-head,.collection-item { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr) minmax(0,1fr); align-items:center; gap:.65rem; }
+.collection-head { padding:.65rem .75rem; color:var(--muted-foreground); background:var(--muted); border-radius:.5rem; font-size:var(--text-xs); }
+.collection-head span:not(:first-child) { text-align:end; }
+.collection-item { position:relative; padding:.9rem .75rem; border-bottom:1px solid var(--border); background:var(--card); font-size:var(--text-sm); }
+.collection-fund { display:flex; gap:.6rem; align-items:center; }
+.collection-mark { display:grid; flex:none; place-items:center; }
+.collection-numbers { min-width:0; display:grid; gap:.2rem; text-align:end; }
+.collection-value dd { overflow-wrap:anywhere; }
+.collection-numbers .collection-value + .collection-value { font-size:var(--text-xs); }
+.holding-collection[data-view=list] .collection-value dt { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+.holding-collection:not([data-view=list]) .collection-items { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap:.7rem; padding:.35rem; }
+.holding-collection:not([data-view=list]) .collection-item { grid-template-columns:repeat(2,minmax(0,1fr)); align-content:start; align-items:start; row-gap:1rem; border:1px solid var(--border); border-radius:.9rem; padding:1.1rem; }
+.holding-collection:not([data-view=list]) .collection-fund { grid-column:1/-1; padding-bottom:.75rem; border-bottom:1px solid var(--border); }
+.holding-collection:not([data-view=list]) .collection-numbers { text-align:start; gap:.7rem; }
+.holding-collection:not([data-view=list]) .collection-value dt { color:var(--muted-foreground); font-size:var(--text-xs); }
+.holding-collection:not([data-view=list]) .collection-value dd { margin-top:.15rem; font-size:var(--text-sm); }
+.holding-collection[data-view=pack] .collection-items { grid-template-columns:minmax(0,21rem); justify-content:center; padding:1.7rem 1.5rem .5rem; }
+.holding-collection[data-view=pack] .collection-item { grid-area:1/1; box-shadow:var(--shadow-sm); }
+.collection-step { display:grid; place-items:center; width:1.85rem; height:1.85rem; border:1px solid var(--border); border-radius:50%; }
+.collection-step:hover { background:var(--muted); }
+@container (max-width:27rem) {
+  .collection-mark { display:none; }
+  .collection-head,.collection-item { padding-inline:.25rem; column-gap:.35rem; }
+  .collection-head { font-size:.72rem; }
+}

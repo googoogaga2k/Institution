@@ -1,0 +1,361 @@
+{
+  "code": "020640",
+  "name": "广发半导体设备ETF联接C",
+  "anchorDate": "2026-11-13",
+  "span": 30,
+  "series": [
+    {
+      "date": "2026-10-15",
+      "net": 8000
+    },
+    {
+      "date": "2026-10-16",
+      "net": 12000
+    },
+    {
+      "date": "2026-10-17",
+      "net": 0
+    },
+    {
+      "date": "2026-10-18",
+      "net": 0
+    },
+    {
+      "date": "2026-10-19",
+      "net": 2468
+    },
+    {
+      "date": "2026-10-20",
+      "net": 2188
+    },
+    {
+      "date": "2026-10-21",
+      "net": 288
+    },
+    {
+      "date": "2026-10-22",
+      "net": 288
+    },
+    {
+      "date": "2026-10-23",
+      "net": 228
+    },
+    {
+      "date": "2026-10-24",
+      "net": 0
+    },
+    {
+      "date": "2026-10-25",
+      "net": 0
+    },
+    {
+      "date": "2026-10-26",
+      "net": -7979
+    },
+    {
+      "date": "2026-10-27",
+      "net": -30667
+    },
+    {
+      "date": "2026-10-28",
+      "net": -268861
+    },
+    {
+      "date": "2026-10-29",
+      "net": 0
+    },
+    {
+      "date": "2026-10-30",
+      "net": -13611
+    },
+    {
+      "date": "2026-10-31",
+      "net": 0
+    },
+    {
+      "date": "2026-11-01",
+      "net": 0
+    },
+    {
+      "date": "2026-11-02",
+      "net": -648
+    },
+    {
+      "date": "2026-11-03",
+      "net": 0
+    },
+    {
+      "date": "2026-11-04",
+      "net": -1076
+    },
+    {
+      "date": "2026-11-05",
+      "net": -42308
+    },
+    {
+      "date": "2026-11-06",
+      "net": 13000
+    },
+    {
+      "date": "2026-11-07",
+      "net": 0
+    },
+    {
+      "date": "2026-11-08",
+      "net": 0
+    },
+    {
+      "date": "2026-11-09",
+      "net": 10000
+    },
+    {
+      "date": "2026-11-10",
+      "net": 2000
+    },
+    {
+      "date": "2026-11-11",
+      "net": 0
+    },
+    {
+      "date": "2026-11-12",
+      "net": 0
+    },
+    {
+      "date": "2026-11-13",
+      "net": 0
+    }
+  ],
+  "recent": [
+    {
+      "id": "020640-o89",
+      "day": "2026-11-10",
+      "creatorId": "2119000000000000194",
+      "creatorName": "先赚他一个亿",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "020640-o88",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000000194",
+      "creatorName": "先赚他一个亿",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 10000,
+      "pending": false
+    },
+    {
+      "id": "020640-o86",
+      "day": "2026-11-06",
+      "creatorId": "2119000000000001237",
+      "creatorName": "阳光空气与你",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 8000,
+      "pending": false
+    },
+    {
+      "id": "020640-o87",
+      "day": "2026-11-06",
+      "creatorId": "2119000000000000194",
+      "creatorName": "先赚他一个亿",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 5000,
+      "pending": false
+    },
+    {
+      "id": "020640-o77",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000599",
+      "creatorName": "小鱼理财策略",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 24362,
+      "pending": false
+    },
+    {
+      "id": "020640-o78",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000194",
+      "creatorName": "先赚他一个亿",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 4000,
+      "pending": false
+    },
+    {
+      "id": "020640-o79",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000189",
+      "creatorName": "偶影随行",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 512,
+      "pending": false
+    },
+    {
+      "id": "020640-o80",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000503",
+      "creatorName": "小Yan财记",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 560,
+      "pending": false
+    },
+    {
+      "id": "020640-o81",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000599",
+      "creatorName": "小鱼理财策略",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 24362,
+      "pending": false
+    },
+    {
+      "id": "020640-o82",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000189",
+      "creatorName": "偶影随行",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 512,
+      "pending": false
+    },
+    {
+      "id": "020640-o83",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000194",
+      "creatorName": "先赚他一个亿",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 4000,
+      "pending": false
+    },
+    {
+      "id": "020640-o76",
+      "day": "2026-11-04",
+      "creatorId": "2119000000000000503",
+      "creatorName": "小Yan财记",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 1076,
+      "pending": false
+    },
+    {
+      "id": "020640-o75",
+      "day": "2026-11-02",
+      "creatorId": "2119000000000000503",
+      "creatorName": "小Yan财记",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 648,
+      "pending": false
+    },
+    {
+      "id": "020640-o72",
+      "day": "2026-10-30",
+      "creatorId": "2119000000000000599",
+      "creatorName": "小鱼理财策略",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 10000,
+      "pending": false
+    },
+    {
+      "id": "020640-o73",
+      "day": "2026-10-30",
+      "creatorId": "2119000000000000599",
+      "creatorName": "小鱼理财策略",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 10000,
+      "pending": false
+    },
+    {
+      "id": "020640-o74",
+      "day": "2026-10-30",
+      "creatorId": "2119000000000000282",
+      "creatorName": "古月趋势交易",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 33611,
+      "pending": false
+    },
+    {
+      "id": "020640-o70",
+      "day": "2026-10-28",
+      "creatorId": "2119000000000000503",
+      "creatorName": "小Yan财记",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 927,
+      "pending": false
+    },
+    {
+      "id": "020640-o71",
+      "day": "2026-10-28",
+      "creatorId": "2119000000000001345",
+      "creatorName": "少然说财经",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 267934,
+      "pending": false
+    },
+    {
+      "id": "020640-o67",
+      "day": "2026-10-27",
+      "creatorId": "2119000000000000223",
+      "creatorName": "冰冰养基妹",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 25700,
+      "pending": false
+    },
+    {
+      "id": "020640-o68",
+      "day": "2026-10-27",
+      "creatorId": "2119000000000000503",
+      "creatorName": "小Yan财记",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 288,
+      "pending": false
+    }
+  ],
+  "pending": 2,
+  "holdings": [],
+  "coverage": {
+    "channel": "渠道采集数据",
+    "batches": 0,
+    "latest": "2026-11-13",
+    "example": false,
+    "note": "持仓为观察日快照，操作来自达人交易记录"
+  },
+  "channelChanges": [],
+  "posts": []
+}

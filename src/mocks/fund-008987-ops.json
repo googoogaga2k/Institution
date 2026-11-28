@@ -1,0 +1,522 @@
+{
+  "code": "008987",
+  "name": "广发上海金ETF联接C",
+  "anchorDate": "2026-11-13",
+  "span": 30,
+  "series": [
+    {
+      "date": "2026-10-15",
+      "net": 300
+    },
+    {
+      "date": "2026-10-16",
+      "net": 5800
+    },
+    {
+      "date": "2026-10-17",
+      "net": 0
+    },
+    {
+      "date": "2026-10-18",
+      "net": 0
+    },
+    {
+      "date": "2026-10-19",
+      "net": 2700
+    },
+    {
+      "date": "2026-10-20",
+      "net": 3088
+    },
+    {
+      "date": "2026-10-21",
+      "net": 2688
+    },
+    {
+      "date": "2026-10-22",
+      "net": 1300
+    },
+    {
+      "date": "2026-10-23",
+      "net": 3700
+    },
+    {
+      "date": "2026-10-24",
+      "net": 0
+    },
+    {
+      "date": "2026-10-25",
+      "net": 0
+    },
+    {
+      "date": "2026-10-26",
+      "net": 2700
+    },
+    {
+      "date": "2026-10-27",
+      "net": 1528
+    },
+    {
+      "date": "2026-10-28",
+      "net": -1648
+    },
+    {
+      "date": "2026-10-29",
+      "net": -2630
+    },
+    {
+      "date": "2026-10-30",
+      "net": 200
+    },
+    {
+      "date": "2026-10-31",
+      "net": 0
+    },
+    {
+      "date": "2026-11-01",
+      "net": 0
+    },
+    {
+      "date": "2026-11-02",
+      "net": 5985
+    },
+    {
+      "date": "2026-11-03",
+      "net": -7527
+    },
+    {
+      "date": "2026-11-04",
+      "net": -8096
+    },
+    {
+      "date": "2026-11-05",
+      "net": -6926
+    },
+    {
+      "date": "2026-11-06",
+      "net": 1688
+    },
+    {
+      "date": "2026-11-07",
+      "net": 0
+    },
+    {
+      "date": "2026-11-08",
+      "net": 0
+    },
+    {
+      "date": "2026-11-09",
+      "net": -6997
+    },
+    {
+      "date": "2026-11-10",
+      "net": 200
+    },
+    {
+      "date": "2026-11-11",
+      "net": 200
+    },
+    {
+      "date": "2026-11-12",
+      "net": 200
+    },
+    {
+      "date": "2026-11-13",
+      "net": 0
+    }
+  ],
+  "recent": [
+    {
+      "id": "008987-o154",
+      "day": "2026-11-12",
+      "creatorId": "2119000000000000410",
+      "creatorName": "大表妹吖",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o155",
+      "day": "2026-11-12",
+      "creatorId": "2119000000000000174",
+      "creatorName": "你的甜甜呀",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o152",
+      "day": "2026-11-11",
+      "creatorId": "2119000000000000410",
+      "creatorName": "大表妹吖",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o153",
+      "day": "2026-11-11",
+      "creatorId": "2119000000000000174",
+      "creatorName": "你的甜甜呀",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o150",
+      "day": "2026-11-10",
+      "creatorId": "2119000000000000410",
+      "creatorName": "大表妹吖",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o151",
+      "day": "2026-11-10",
+      "creatorId": "2119000000000000174",
+      "creatorName": "你的甜甜呀",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o144",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000000503",
+      "creatorName": "小Yan财记",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 2214,
+      "pending": false
+    },
+    {
+      "id": "008987-o145",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000001416",
+      "creatorName": "老婆本路上奋斗的小恒",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 5083,
+      "pending": false
+    },
+    {
+      "id": "008987-o146",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000000132",
+      "creatorName": "乘风已归来",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 200,
+      "pending": false
+    },
+    {
+      "id": "008987-o147",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000000174",
+      "creatorName": "你的甜甜呀",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o141",
+      "day": "2026-11-06",
+      "creatorId": "2119000000000000503",
+      "creatorName": "小Yan财记",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 588,
+      "pending": false
+    },
+    {
+      "id": "008987-o142",
+      "day": "2026-11-06",
+      "creatorId": "2119000000000001416",
+      "creatorName": "老婆本路上奋斗的小恒",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 1000,
+      "pending": false
+    },
+    {
+      "id": "008987-o143",
+      "day": "2026-11-06",
+      "creatorId": "2119000000000000174",
+      "creatorName": "你的甜甜呀",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o135",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000410",
+      "creatorName": "大表妹吖",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o136",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000174",
+      "creatorName": "你的甜甜呀",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o137",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000001416",
+      "creatorName": "老婆本路上奋斗的小恒",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 7226,
+      "pending": false
+    },
+    {
+      "id": "008987-o138",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000174",
+      "creatorName": "你的甜甜呀",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o129",
+      "day": "2026-11-04",
+      "creatorId": "2119000000000000410",
+      "creatorName": "大表妹吖",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o130",
+      "day": "2026-11-04",
+      "creatorId": "2119000000000000174",
+      "creatorName": "你的甜甜呀",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 100,
+      "pending": false
+    },
+    {
+      "id": "008987-o131",
+      "day": "2026-11-04",
+      "creatorId": "2119000000000000503",
+      "creatorName": "小Yan财记",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 5423,
+      "pending": false
+    }
+  ],
+  "pending": 7,
+  "holdings": [
+    {
+      "creatorId": "2119000000000000367",
+      "creatorName": "基界招财猫",
+      "platform": "蚂蚁财富",
+      "amount": 115550,
+      "returnRate": -7.95,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000314",
+      "creatorName": "咩咩tt",
+      "platform": "蚂蚁财富",
+      "amount": 63112,
+      "returnRate": -0.03,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000388",
+      "creatorName": "大叔百万养基",
+      "platform": "天天基金",
+      "amount": 58625,
+      "returnRate": -13.79,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000001094",
+      "creatorName": "荣姐养基路",
+      "platform": "天天基金",
+      "amount": 55123,
+      "returnRate": -8.13,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000934",
+      "creatorName": "理财boy",
+      "platform": "蚂蚁财富",
+      "amount": 50384,
+      "returnRate": -14.6,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000867",
+      "creatorName": "清衫不染",
+      "platform": "蚂蚁财富",
+      "amount": 47048,
+      "returnRate": -8.01,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000001359",
+      "creatorName": "草根趋势交易",
+      "platform": "蚂蚁财富",
+      "amount": 45146,
+      "returnRate": -11.48,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000\n001345",
+      "creatorName": "2119000000000\n001345",
+      "platform": null,
+      "amount": 40901,
+      "returnRate": -9.11,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000001416",
+      "creatorName": "老婆本路上奋斗的小恒",
+      "platform": "蚂蚁财富",
+      "amount": 31162,
+      "returnRate": -5.74,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000001191",
+      "creatorName": "跟着国哥有肉吃",
+      "platform": "蚂蚁财富",
+      "amount": 28341,
+      "returnRate": -7.59,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000504",
+      "creatorName": "小Z养基买房",
+      "platform": "蚂蚁财富",
+      "amount": 27769,
+      "returnRate": -7.44,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000001355",
+      "creatorName": "顺顺顺买基金",
+      "platform": "蚂蚁财富",
+      "amount": 23610,
+      "returnRate": -5.94,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000001187",
+      "creatorName": "趋势交易的宣小妹",
+      "platform": "蚂蚁财富",
+      "amount": 23508,
+      "returnRate": -10.62,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000671",
+      "creatorName": "我是瑶瑶啊",
+      "platform": "蚂蚁财富",
+      "amount": 23275,
+      "returnRate": -8.58,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000001277",
+      "creatorName": "青春姐理财记",
+      "platform": "蚂蚁财富",
+      "amount": 20350,
+      "returnRate": -2.22,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000001347",
+      "creatorName": "小老虎理财说",
+      "platform": "蚂蚁财富",
+      "amount": 18260,
+      "returnRate": -8.7,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000005",
+      "creatorName": "喵星人爱养基",
+      "platform": "蚂蚁财富",
+      "amount": 15892,
+      "returnRate": -9.2,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000807",
+      "creatorName": "榕哥买在无人问津时",
+      "platform": "蚂蚁财富",
+      "amount": 14067,
+      "returnRate": -6.22,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000837",
+      "creatorName": "汤显威",
+      "platform": "蚂蚁财富",
+      "amount": 13634,
+      "returnRate": -9.11,
+      "firstDate": ""
+    },
+    {
+      "creatorId": "2119000000000000597",
+      "creatorName": "小青青投资说",
+      "platform": "蚂蚁财富",
+      "amount": 13469,
+      "returnRate": -8.17,
+      "firstDate": ""
+    }
+  ],
+  "coverage": {
+    "channel": "渠道采集数据",
+    "batches": 0,
+    "latest": "2026-10-23",
+    "example": false,
+    "note": "持仓为观察日快照，操作来自达人交易记录"
+  },
+  "channelChanges": [],
+  "posts": []
+}

@@ -1,0 +1,187 @@
+{
+  "anchorDate": "2026-11-13",
+  "coverage": {
+    "scope": "已收录基金按赛道聚合",
+    "totalFunds": 20,
+    "example": false
+  },
+  "themes": [
+    {
+      "theme": "黄金",
+      "fundCount": 2,
+      "ourCount": 1,
+      "peerCount": 1,
+      "avgReturn1y": -12.05,
+      "bestRank": {
+        "name": "华安黄金 ETF 联接A",
+        "rankNo": 1161,
+        "rankCount": 2093
+      }
+    },
+    {
+      "theme": "半导体",
+      "fundCount": 3,
+      "ourCount": 1,
+      "peerCount": 2,
+      "avgReturn1y": 3.5250000000000004,
+      "bestRank": {
+        "name": "国泰 CES 半导体芯片 ETF 联接A",
+        "rankNo": 617,
+        "rankCount": 3741
+      }
+    },
+    {
+      "theme": "海外科技",
+      "fundCount": 1,
+      "ourCount": 1,
+      "peerCount": 0,
+      "avgReturn1y": null,
+      "bestRank": null
+    },
+    {
+      "theme": "医药",
+      "fundCount": 1,
+      "ourCount": 1,
+      "peerCount": 0,
+      "avgReturn1y": null,
+      "bestRank": null
+    },
+    {
+      "theme": "纯债",
+      "fundCount": 1,
+      "ourCount": 1,
+      "peerCount": 0,
+      "avgReturn1y": null,
+      "bestRank": null
+    },
+    {
+      "theme": "股票",
+      "fundCount": 1,
+      "ourCount": 0,
+      "peerCount": 1,
+      "avgReturn1y": -0.19,
+      "bestRank": {
+        "name": "富国中证煤炭指数(LOF)C",
+        "rankNo": 454,
+        "rankCount": 2492
+      }
+    },
+    {
+      "theme": "偏股",
+      "fundCount": 1,
+      "ourCount": 0,
+      "peerCount": 1,
+      "avgReturn1y": -11.47,
+      "bestRank": {
+        "name": "兴业先进制造混合发起式A",
+        "rankNo": 2730,
+        "rankCount": 4834
+      }
+    },
+    {
+      "theme": "人工智能",
+      "fundCount": 1,
+      "ourCount": 0,
+      "peerCount": 1,
+      "avgReturn1y": 64.92,
+      "bestRank": null
+    },
+    {
+      "theme": "宽基",
+      "fundCount": 2,
+      "ourCount": 1,
+      "peerCount": 1,
+      "avgReturn1y": -0.20000000000000018,
+      "bestRank": {
+        "name": "易方达中证 A500 ETF 联接A",
+        "rankNo": 521,
+        "rankCount": 2133
+      }
+    },
+    {
+      "theme": "港股科技",
+      "fundCount": 1,
+      "ourCount": 0,
+      "peerCount": 1,
+      "avgReturn1y": -15.6,
+      "bestRank": {
+        "name": "华夏恒生科技 ETF 联接A",
+        "rankNo": 899,
+        "rankCount": 2060
+      }
+    },
+    {
+      "theme": "红利",
+      "fundCount": 1,
+      "ourCount": 0,
+      "peerCount": 1,
+      "avgReturn1y": -1.37,
+      "bestRank": {
+        "name": "大成中证红利低波指数A",
+        "rankNo": 316,
+        "rankCount": 3237
+      }
+    },
+    {
+      "theme": "消费",
+      "fundCount": 1,
+      "ourCount": 0,
+      "peerCount": 1,
+      "avgReturn1y": 2.71,
+      "bestRank": {
+        "name": "招商中证白酒指数A",
+        "rankNo": 1794,
+        "rankCount": 3051
+      }
+    },
+    {
+      "theme": "煤炭",
+      "fundCount": 1,
+      "ourCount": 0,
+      "peerCount": 1,
+      "avgReturn1y": 18.74,
+      "bestRank": {
+        "name": "工银瑞信中证煤炭指数A",
+        "rankNo": 2409,
+        "rankCount": 3764
+      }
+    },
+    {
+      "theme": "先进制造",
+      "fundCount": 1,
+      "ourCount": 0,
+      "peerCount": 1,
+      "avgReturn1y": 12.58,
+      "bestRank": {
+        "name": "中欧先进制造股票A",
+        "rankNo": 468,
+        "rankCount": 1925
+      }
+    },
+    {
+      "theme": "创新药",
+      "fundCount": 1,
+      "ourCount": 0,
+      "peerCount": 1,
+      "avgReturn1y": 21.55,
+      "bestRank": {
+        "name": "南方中证创新药产业 ETF 联接A",
+        "rankNo": 2397,
+        "rankCount": 3298
+      }
+    },
+    {
+      "theme": "高股息",
+      "fundCount": 1,
+      "ourCount": 0,
+      "peerCount": 1,
+      "avgReturn1y": -3.05,
+      "bestRank": {
+        "name": "天弘港股通高股息A",
+        "rankNo": 981,
+        "rankCount": 3611
+      }
+    }
+  ],
+  "news": []
+}

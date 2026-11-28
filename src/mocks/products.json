@@ -1,0 +1,338 @@
+{
+  "anchorDate": "2026-11-13",
+  "span": 30,
+  "rows": [
+    {
+      "code": "008987",
+      "name": "广发上海金ETF联接C",
+      "category": "指数型",
+      "theme": "黄金",
+      "shares": [
+        {
+          "share": "C",
+          "shareCode": "008987",
+          "name": "广发上海金ETF联接C"
+        }
+      ],
+      "stats": {
+        "holders": 77,
+        "holdingsValue": 982351,
+        "netInflow": -1547,
+        "pending": 7,
+        "posts": 0
+      },
+      "today": {
+        "buyAmount": 0,
+        "buyPeople": 0,
+        "sellAmount": 0,
+        "sellPeople": 0
+      },
+      "flow7": [
+        {
+          "date": "2026-11-07",
+          "net": 0
+        },
+        {
+          "date": "2026-11-08",
+          "net": 0
+        },
+        {
+          "date": "2026-11-09",
+          "net": -6997
+        },
+        {
+          "date": "2026-11-10",
+          "net": 200
+        },
+        {
+          "date": "2026-11-11",
+          "net": 200
+        },
+        {
+          "date": "2026-11-12",
+          "net": 200
+        },
+        {
+          "date": "2026-11-13",
+          "net": 0
+        }
+      ],
+      "channelChanges": []
+    },
+    {
+      "code": "020640",
+      "name": "广发半导体设备ETF联接C",
+      "category": "指数型",
+      "theme": "半导体",
+      "shares": [
+        {
+          "share": "C",
+          "shareCode": "020640",
+          "name": "广发半导体设备ETF联接C"
+        }
+      ],
+      "stats": {
+        "holders": 0,
+        "holdingsValue": 0,
+        "netInflow": -314690,
+        "pending": 2,
+        "posts": 0
+      },
+      "today": {
+        "buyAmount": 0,
+        "buyPeople": 0,
+        "sellAmount": 0,
+        "sellPeople": 0
+      },
+      "flow7": [
+        {
+          "date": "2026-11-07",
+          "net": 0
+        },
+        {
+          "date": "2026-11-08",
+          "net": 0
+        },
+        {
+          "date": "2026-11-09",
+          "net": 10000
+        },
+        {
+          "date": "2026-11-10",
+          "net": 2000
+        },
+        {
+          "date": "2026-11-11",
+          "net": 0
+        },
+        {
+          "date": "2026-11-12",
+          "net": 0
+        },
+        {
+          "date": "2026-11-13",
+          "net": 0
+        }
+      ],
+      "channelChanges": []
+    },
+    {
+      "code": "021277",
+      "name": "广发全球精选股票(QDII)人民币C",
+      "category": "QDII",
+      "theme": "海外科技",
+      "shares": [
+        {
+          "share": "C",
+          "shareCode": "021277",
+          "name": "广发全球精选股票(QDII)人民币C"
+        }
+      ],
+      "stats": {
+        "holders": 0,
+        "holdingsValue": 0,
+        "netInflow": 69129,
+        "pending": 14,
+        "posts": 0
+      },
+      "today": {
+        "buyAmount": 0,
+        "buyPeople": 0,
+        "sellAmount": 0,
+        "sellPeople": 0
+      },
+      "flow7": [
+        {
+          "date": "2026-11-07",
+          "net": 0
+        },
+        {
+          "date": "2026-11-08",
+          "net": 0
+        },
+        {
+          "date": "2026-11-09",
+          "net": 4000
+        },
+        {
+          "date": "2026-11-10",
+          "net": 4000
+        },
+        {
+          "date": "2026-11-11",
+          "net": 4000
+        },
+        {
+          "date": "2026-11-12",
+          "net": 0
+        },
+        {
+          "date": "2026-11-13",
+          "net": 0
+        }
+      ],
+      "channelChanges": [
+        {
+          "key": "京东金融-0|shelf-on|021277",
+          "kind": "shelf-on",
+          "channel": "京东金融",
+          "board": null,
+          "slot": "首页焦点图",
+          "slotId": "京东金融-0",
+          "code": "021277",
+          "name": "广发全球精选股票(QDII)人民币C",
+          "isUs": true,
+          "rank": 1,
+          "prevRank": null,
+          "date": "2026-11-13",
+          "previousDate": "2026-11-12"
+        },
+        {
+          "key": "蚂蚁财富-3|shelf-off|021277",
+          "kind": "shelf-off",
+          "channel": "蚂蚁财富",
+          "board": null,
+          "slot": "搜索词直达卡",
+          "slotId": "蚂蚁财富-3",
+          "code": "021277",
+          "name": "广发全球精选股票(QDII)人民币C",
+          "isUs": true,
+          "rank": null,
+          "prevRank": 2,
+          "date": "2026-11-13",
+          "previousDate": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "code": "000369",
+      "name": "广发全球医疗保健指数人民币(QDII)A",
+      "category": "指数型",
+      "theme": "医药",
+      "shares": [
+        {
+          "share": "A",
+          "shareCode": "000369",
+          "name": "广发全球医疗保健指数人民币(QDII)A"
+        }
+      ],
+      "stats": {
+        "holders": 0,
+        "holdingsValue": 0,
+        "netInflow": -78582,
+        "pending": 4,
+        "posts": 0
+      },
+      "today": {
+        "buyAmount": 0,
+        "buyPeople": 0,
+        "sellAmount": 0,
+        "sellPeople": 0
+      },
+      "flow7": [
+        {
+          "date": "2026-11-07",
+          "net": 0
+        },
+        {
+          "date": "2026-11-08",
+          "net": 0
+        },
+        {
+          "date": "2026-11-09",
+          "net": 100
+        },
+        {
+          "date": "2026-11-10",
+          "net": 100
+        },
+        {
+          "date": "2026-11-11",
+          "net": 100
+        },
+        {
+          "date": "2026-11-12",
+          "net": 0
+        },
+        {
+          "date": "2026-11-13",
+          "net": 0
+        }
+      ],
+      "channelChanges": []
+    },
+    {
+      "code": "021151",
+      "name": "广发景秀纯债C",
+      "category": "债券型",
+      "theme": "纯债",
+      "shares": [
+        {
+          "share": "C",
+          "shareCode": "021151",
+          "name": "广发景秀纯债C"
+        }
+      ],
+      "stats": {
+        "holders": 0,
+        "holdingsValue": 0,
+        "netInflow": 830610,
+        "pending": 3,
+        "posts": 0
+      },
+      "today": {
+        "buyAmount": 0,
+        "buyPeople": 0,
+        "sellAmount": 0,
+        "sellPeople": 0
+      },
+      "flow7": [
+        {
+          "date": "2026-11-07",
+          "net": 0
+        },
+        {
+          "date": "2026-11-08",
+          "net": 0
+        },
+        {
+          "date": "2026-11-09",
+          "net": 95000
+        },
+        {
+          "date": "2026-11-10",
+          "net": 0
+        },
+        {
+          "date": "2026-11-11",
+          "net": 0
+        },
+        {
+          "date": "2026-11-12",
+          "net": 0
+        },
+        {
+          "date": "2026-11-13",
+          "net": 0
+        }
+      ],
+      "channelChanges": [
+        {
+          "key": "天天基金-3|shelf-on|021151",
+          "kind": "shelf-on",
+          "channel": "天天基金",
+          "board": null,
+          "slot": "搜索词直达卡",
+          "slotId": "天天基金-3",
+          "code": "021151",
+          "name": "广发景秀纯债C",
+          "isUs": true,
+          "rank": 2,
+          "prevRank": null,
+          "date": "2026-11-13",
+          "previousDate": "2026-11-12"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "anchorDate": "2026-11-13",
+  "dimensions": [
+    {
+      "key": "nav",
+      "label": "基金净值与排名",
+      "latest": "2026-11-13",
+      "note": "日频",
+      "connected": true
+    },
+    {
+      "key": "trade",
+      "label": "达人加减仓",
+      "latest": "2026-11-13",
+      "note": "日频",
+      "connected": true
+    },
+    {
+      "key": "holding",
+      "label": "达人持仓快照",
+      "latest": "2026-10-23",
+      "note": "按批次",
+      "connected": true
+    },
+    {
+      "key": "channel",
+      "label": "渠道榜单与展位",
+      "latest": "2026-11-13",
+      "note": "按日快照",
+      "connected": true
+    },
+    {
+      "key": "news",
+      "label": "财经资讯",
+      "latest": null,
+      "note": "未接入",
+      "connected": false
+    },
+    {
+      "key": "sentiment",
+      "label": "舆情归档",
+      "latest": null,
+      "note": "未接入",
+      "connected": false
+    },
+    {
+      "key": "content",
+      "label": "达人内容与曝光",
+      "latest": null,
+      "note": "未接入",
+      "connected": false
+    }
+  ]
+}

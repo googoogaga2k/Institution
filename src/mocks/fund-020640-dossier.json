@@ -1,0 +1,59 @@
+{
+  "identity": {
+    "code": "020640",
+    "shortName": "广发半导体设备ETF联接C",
+    "companyName": "广发基金",
+    "fundType": "指数型-股票",
+    "riskLevel": "R4",
+    "estabDate": "2024-03-05",
+    "managers": "吕鑫",
+    "benchmark": "",
+    "managementFeePct": 0.5,
+    "custodyFeePct": 0.1,
+    "assetSizeYuan": 7345999999.999999,
+    "sizeDate": "2026-09-30"
+  },
+  "perf": {
+    "oneMonth": [],
+    "threeMonth": [],
+    "sixMonth": [],
+    "oneYear": [],
+    "threeYear": []
+  },
+  "drawdown": [],
+  "maxDrawdown": {
+    "pct": 0,
+    "from": "",
+    "to": ""
+  },
+  "ranks": [],
+  "scale": [],
+  "holdings": [],
+  "investor": {
+    "holderDate": "",
+    "personalPct": null,
+    "institutionPct": null,
+    "sharesText": "—"
+  },
+  "buckets": [],
+  "available": {
+    "perf": false,
+    "sameIndex": false,
+    "ranks": false,
+    "scale": false,
+    "investor": false,
+    "holdings": false
+  },
+  "meta": {
+    "anchor": "2026-11-13",
+    "coverageKnown": true,
+    "source": "house"
+  },
+  "coverage": {
+    "channel": "渠道采集数据",
+    "batches": 0,
+    "latest": "2026-11-13",
+    "example": false,
+    "note": "持仓为观察日快照，操作来自达人交易记录"
+  }
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 200 200">
+<!-- Back pedestal -->
+<ellipse cx="100" cy="145" fill="url(#pGrad1)" rx="72" ry="24"></ellipse>
+<ellipse cx="100" cy="138" fill="url(#pGrad2)" rx="58" ry="18"></ellipse>
+<!-- Floating play card -->
+<rect fill="url(#cardGrad)" height="34" rx="8" stroke="#FFFFFF" stroke-width="2" transform="rotate(-12 25 65)" width="44" x="25" y="65"></rect>
+<polygon fill="#FFFFFF" points="46,80 54,85 46,90" transform="rotate(-12 25 65)"></polygon>
+<!-- Floating chart card -->
+<rect fill="url(#cardGrad)" height="34" rx="8" stroke="#FFFFFF" stroke-width="2" transform="rotate(10 135 48)" width="44" x="135" y="48"></rect>
+<path d="M142,72 L150,64 L158,68 L168,58" stroke="#2563EB" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" transform="rotate(10 135 48)"></path>
+<!-- Center 3D Avatar sphere & body -->
+<circle cx="100" cy="88" fill="url(#headGrad)" filter="drop-shadow(0 6px 12px rgba(37,99,235,0.3))" r="22"></circle>
+<path d="M72,132 C72,112 84,106 100,106 C116,106 128,112 128,132 C128,136 100,140 72,132 Z" fill="url(#bodyGrad)"></path>
+<!-- Gradients -->
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="pGrad1" x1="100" x2="100" y1="121" y2="169">
+<stop stop-color="#93C5FD" stop-opacity="0.8"></stop>
+<stop offset="1" stop-color="#3B82F6" stop-opacity="0.9"></stop>
+</linearGradient>
+<linearGradient gradientUnits="userSpaceOnUse" id="pGrad2" x1="100" x2="100" y1="120" y2="156">
+<stop stop-color="#FFFFFF"></stop>
+<stop offset="1" stop-color="#BFDBFE"></stop>
+</linearGradient>
+<linearGradient gradientUnits="userSpaceOnUse" id="cardGrad" x1="0" x2="44" y1="0" y2="34">
+<stop stop-color="#FFFFFF" stop-opacity="0.9"></stop>
+<stop offset="1" stop-color="#DBEAFE" stop-opacity="0.8"></stop>
+</linearGradient>
+<linearGradient gradientUnits="userSpaceOnUse" id="headGrad" x1="85" x2="118" y1="70" y2="105">
+<stop stop-color="#60A5FA"></stop>
+<stop offset="1" stop-color="#1D4ED8"></stop>
+</linearGradient>
+<linearGradient gradientUnits="userSpaceOnUse" id="bodyGrad" x1="72" x2="128" y1="106" y2="136">
+<stop stop-color="#3B82F6"></stop>
+<stop offset="1" stop-color="#1E40AF"></stop>
+</linearGradient>
+</defs>
+</svg>

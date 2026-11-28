@@ -1,0 +1,377 @@
+{
+  "code": "021151",
+  "name": "广发景秀纯债C",
+  "anchorDate": "2026-11-13",
+  "span": 30,
+  "series": [
+    {
+      "date": "2026-10-15",
+      "net": 0
+    },
+    {
+      "date": "2026-10-16",
+      "net": 0
+    },
+    {
+      "date": "2026-10-17",
+      "net": 0
+    },
+    {
+      "date": "2026-10-18",
+      "net": 0
+    },
+    {
+      "date": "2026-10-19",
+      "net": 80896
+    },
+    {
+      "date": "2026-10-20",
+      "net": 229937
+    },
+    {
+      "date": "2026-10-21",
+      "net": 94974
+    },
+    {
+      "date": "2026-10-22",
+      "net": 0
+    },
+    {
+      "date": "2026-10-23",
+      "net": 0
+    },
+    {
+      "date": "2026-10-24",
+      "net": 0
+    },
+    {
+      "date": "2026-10-25",
+      "net": 0
+    },
+    {
+      "date": "2026-10-26",
+      "net": 0
+    },
+    {
+      "date": "2026-10-27",
+      "net": 0
+    },
+    {
+      "date": "2026-10-28",
+      "net": 0
+    },
+    {
+      "date": "2026-10-29",
+      "net": -15102
+    },
+    {
+      "date": "2026-10-30",
+      "net": 100000
+    },
+    {
+      "date": "2026-10-31",
+      "net": 0
+    },
+    {
+      "date": "2026-11-01",
+      "net": 0
+    },
+    {
+      "date": "2026-11-02",
+      "net": -15095
+    },
+    {
+      "date": "2026-11-03",
+      "net": 220000
+    },
+    {
+      "date": "2026-11-04",
+      "net": 0
+    },
+    {
+      "date": "2026-11-05",
+      "net": 0
+    },
+    {
+      "date": "2026-11-06",
+      "net": 40000
+    },
+    {
+      "date": "2026-11-07",
+      "net": 0
+    },
+    {
+      "date": "2026-11-08",
+      "net": 0
+    },
+    {
+      "date": "2026-11-09",
+      "net": 95000
+    },
+    {
+      "date": "2026-11-10",
+      "net": 0
+    },
+    {
+      "date": "2026-11-11",
+      "net": 0
+    },
+    {
+      "date": "2026-11-12",
+      "net": 0
+    },
+    {
+      "date": "2026-11-13",
+      "net": 0
+    }
+  ],
+  "recent": [
+    {
+      "id": "021151-o32",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000001343",
+      "creatorName": "光模块之王",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 95000,
+      "pending": false
+    },
+    {
+      "id": "021151-o31",
+      "day": "2026-11-06",
+      "creatorId": "2119000000000001343",
+      "creatorName": "光模块之王",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 40000,
+      "pending": false
+    },
+    {
+      "id": "021151-o26",
+      "day": "2026-11-03",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 100000,
+      "pending": false
+    },
+    {
+      "id": "021151-o27",
+      "day": "2026-11-03",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 100000,
+      "pending": false
+    },
+    {
+      "id": "021151-o28",
+      "day": "2026-11-03",
+      "creatorId": "2119000000000000182",
+      "creatorName": "债基女神凯瑟琳",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 20000,
+      "pending": false
+    },
+    {
+      "id": "021151-o25",
+      "day": "2026-11-02",
+      "creatorId": "2119000000000001237",
+      "creatorName": "阳光空气与你",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 15095,
+      "pending": false
+    },
+    {
+      "id": "021151-o24",
+      "day": "2026-10-30",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 100000,
+      "pending": false
+    },
+    {
+      "id": "021151-o22",
+      "day": "2026-10-29",
+      "creatorId": "2119000000000000867",
+      "creatorName": "清衫不染",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 15102,
+      "pending": false
+    },
+    {
+      "id": "021151-o20",
+      "day": "2026-10-21",
+      "creatorId": "2119000000000001005",
+      "creatorName": "童童读财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 100000,
+      "pending": false
+    },
+    {
+      "id": "021151-o21",
+      "day": "2026-10-21",
+      "creatorId": "2119000000000000206",
+      "creatorName": "养基厂老板",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 5026,
+      "pending": false
+    },
+    {
+      "id": "021151-o16",
+      "day": "2026-10-20",
+      "creatorId": "2119000000000000081",
+      "creatorName": "一大发飞冲天",
+      "platform": "天天基金",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 50000,
+      "pending": false
+    },
+    {
+      "id": "021151-o17",
+      "day": "2026-10-20",
+      "creatorId": "2119000000000000081",
+      "creatorName": "一大发飞冲天",
+      "platform": "天天基金",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 90000,
+      "pending": false
+    },
+    {
+      "id": "021151-o18",
+      "day": "2026-10-20",
+      "creatorId": "2119000000000000314",
+      "creatorName": "咩咩tt",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 10063,
+      "pending": false
+    },
+    {
+      "id": "021151-o19",
+      "day": "2026-10-20",
+      "creatorId": "2119000000000000348",
+      "creatorName": "土豆BABA养鸡记",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 100000,
+      "pending": false
+    },
+    {
+      "id": "021151-o13",
+      "day": "2026-10-19",
+      "creatorId": "2119000000000000314",
+      "creatorName": "咩咩tt",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 10063,
+      "pending": false
+    },
+    {
+      "id": "021151-o14",
+      "day": "2026-10-19",
+      "creatorId": "2119000000000001005",
+      "creatorName": "童童读财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 100000,
+      "pending": false
+    },
+    {
+      "id": "021151-o15",
+      "day": "2026-10-19",
+      "creatorId": "2119000000000001179",
+      "creatorName": "赢赢爱吃肉",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 9041,
+      "pending": false
+    },
+    {
+      "id": "021151-o11",
+      "day": "2026-10-12",
+      "creatorId": "2119000000000001179",
+      "creatorName": "赢赢爱吃肉",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 8000,
+      "pending": false
+    },
+    {
+      "id": "021151-o12",
+      "day": "2026-10-12",
+      "creatorId": "2119000000000001179",
+      "creatorName": "赢赢爱吃肉",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 1000,
+      "pending": false
+    },
+    {
+      "id": "021151-o10",
+      "day": "2026-09-29",
+      "creatorId": "2119000000000000553",
+      "creatorName": "小欧养基",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 10029,
+      "pending": false
+    }
+  ],
+  "pending": 3,
+  "holdings": [],
+  "coverage": {
+    "channel": "渠道采集数据",
+    "batches": 0,
+    "latest": "2026-11-13",
+    "example": false,
+    "note": "持仓为观察日快照，操作来自达人交易记录"
+  },
+  "channelChanges": [
+    {
+      "key": "天天基金-3|shelf-on|021151",
+      "kind": "shelf-on",
+      "channel": "天天基金",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "天天基金-3",
+      "code": "021151",
+      "name": "广发景秀纯债C",
+      "isUs": true,
+      "rank": 2,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    }
+  ],
+  "posts": []
+}

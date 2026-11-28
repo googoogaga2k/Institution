@@ -1,0 +1,392 @@
+{
+  "code": "021277",
+  "name": "广发全球精选股票(QDII)人民币C",
+  "anchorDate": "2026-11-13",
+  "span": 30,
+  "series": [
+    {
+      "date": "2026-10-15",
+      "net": 2000
+    },
+    {
+      "date": "2026-10-16",
+      "net": 2000
+    },
+    {
+      "date": "2026-10-17",
+      "net": 0
+    },
+    {
+      "date": "2026-10-18",
+      "net": 0
+    },
+    {
+      "date": "2026-10-19",
+      "net": -3738
+    },
+    {
+      "date": "2026-10-20",
+      "net": 2000
+    },
+    {
+      "date": "2026-10-21",
+      "net": 0
+    },
+    {
+      "date": "2026-10-22",
+      "net": 2000
+    },
+    {
+      "date": "2026-10-23",
+      "net": 22000
+    },
+    {
+      "date": "2026-10-24",
+      "net": 0
+    },
+    {
+      "date": "2026-10-25",
+      "net": 0
+    },
+    {
+      "date": "2026-10-26",
+      "net": 2000
+    },
+    {
+      "date": "2026-10-27",
+      "net": 0
+    },
+    {
+      "date": "2026-10-28",
+      "net": 0
+    },
+    {
+      "date": "2026-10-29",
+      "net": 4000
+    },
+    {
+      "date": "2026-10-30",
+      "net": 6000
+    },
+    {
+      "date": "2026-10-31",
+      "net": 0
+    },
+    {
+      "date": "2026-11-01",
+      "net": 0
+    },
+    {
+      "date": "2026-11-02",
+      "net": 4000
+    },
+    {
+      "date": "2026-11-03",
+      "net": 8000
+    },
+    {
+      "date": "2026-11-04",
+      "net": 2867
+    },
+    {
+      "date": "2026-11-05",
+      "net": 2000
+    },
+    {
+      "date": "2026-11-06",
+      "net": 2000
+    },
+    {
+      "date": "2026-11-07",
+      "net": 0
+    },
+    {
+      "date": "2026-11-08",
+      "net": 0
+    },
+    {
+      "date": "2026-11-09",
+      "net": 4000
+    },
+    {
+      "date": "2026-11-10",
+      "net": 4000
+    },
+    {
+      "date": "2026-11-11",
+      "net": 4000
+    },
+    {
+      "date": "2026-11-12",
+      "net": 0
+    },
+    {
+      "date": "2026-11-13",
+      "net": 0
+    }
+  ],
+  "recent": [
+    {
+      "id": "021277-o50",
+      "day": "2026-11-11",
+      "creatorId": "2119000000000000081",
+      "creatorName": "一大发飞冲天",
+      "platform": "天天基金",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o51",
+      "day": "2026-11-11",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o48",
+      "day": "2026-11-10",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o49",
+      "day": "2026-11-10",
+      "creatorId": "2119000000000000103",
+      "creatorName": "三阳先森",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o45",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o46",
+      "day": "2026-11-09",
+      "creatorId": "2119000000000000103",
+      "creatorName": "三阳先森",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o43",
+      "day": "2026-11-06",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o41",
+      "day": "2026-11-05",
+      "creatorId": "2119000000000000103",
+      "creatorName": "三阳先森",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o36",
+      "day": "2026-11-04",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o37",
+      "day": "2026-11-04",
+      "creatorId": "2119000000000000597",
+      "creatorName": "小青青投资说",
+      "platform": "蚂蚁财富",
+      "direction": "sell",
+      "kind": "manual",
+      "amount": 3133,
+      "pending": false
+    },
+    {
+      "id": "021277-o38",
+      "day": "2026-11-04",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o39",
+      "day": "2026-11-04",
+      "creatorId": "2119000000000000103",
+      "creatorName": "三阳先森",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o32",
+      "day": "2026-11-03",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o33",
+      "day": "2026-11-03",
+      "creatorId": "2119000000000001148",
+      "creatorName": "豆花店主",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o34",
+      "day": "2026-11-03",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o35",
+      "day": "2026-11-03",
+      "creatorId": "2119000000000000103",
+      "creatorName": "三阳先森",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o29",
+      "day": "2026-11-02",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "plan",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o30",
+      "day": "2026-11-02",
+      "creatorId": "2119000000000001148",
+      "creatorName": "豆花店主",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o26",
+      "day": "2026-10-30",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 2000,
+      "pending": false
+    },
+    {
+      "id": "021277-o27",
+      "day": "2026-10-30",
+      "creatorId": "2119000000000000141",
+      "creatorName": "云哥理财",
+      "platform": "蚂蚁财富",
+      "direction": "buy",
+      "kind": "manual",
+      "amount": 2000,
+      "pending": false
+    }
+  ],
+  "pending": 14,
+  "holdings": [],
+  "coverage": {
+    "channel": "渠道采集数据",
+    "batches": 0,
+    "latest": "2026-11-13",
+    "example": false,
+    "note": "持仓为观察日快照，操作来自达人交易记录"
+  },
+  "channelChanges": [
+    {
+      "key": "京东金融-0|shelf-on|021277",
+      "kind": "shelf-on",
+      "channel": "京东金融",
+      "board": null,
+      "slot": "首页焦点图",
+      "slotId": "京东金融-0",
+      "code": "021277",
+      "name": "广发全球精选股票(QDII)人民币C",
+      "isUs": true,
+      "rank": 1,
+      "prevRank": null,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    },
+    {
+      "key": "蚂蚁财富-3|shelf-off|021277",
+      "kind": "shelf-off",
+      "channel": "蚂蚁财富",
+      "board": null,
+      "slot": "搜索词直达卡",
+      "slotId": "蚂蚁财富-3",
+      "code": "021277",
+      "name": "广发全球精选股票(QDII)人民币C",
+      "isUs": true,
+      "rank": null,
+      "prevRank": 2,
+      "date": "2026-11-13",
+      "previousDate": "2026-11-12"
+    }
+  ],
+  "posts": []
+}
